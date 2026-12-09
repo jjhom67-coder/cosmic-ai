@@ -1,0 +1,665 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "attn_implementation": "sdpa",
+  "default_repetition_penalty": 1.1,
+  "plain": [
+    {
+      "id": "T1_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "2",
+          0.9852
+        ],
+        [
+          "3",
+          0.0115
+        ],
+        [
+          "1",
+          0.0011
+        ],
+        [
+          "兩",
+          0.0009
+        ],
+        [
+          "4",
+          0.0002
+        ]
+      ],
+      "real_top1_prob": 0.9852,
+      "round1_final_top1": "2",
+      "round1_final_top1_prob": 0.956,
+      "max_abs_diff_direct_vs_real": 1.049041748046875e-05,
+      "first_layer_top1_matches_and_ge_90pct": 23,
+      "output_rep_penalty_1.1": "2",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "2",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T1_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "早上",
+          0.6056
+        ],
+        [
+          "「",
+          0.0798
+        ],
+        [
+          "好",
+          0.0648
+        ],
+        [
+          "Good",
+          0.0544
+        ],
+        [
+          " morning",
+          0.048
+        ]
+      ],
+      "real_top1_prob": 0.6056,
+      "round1_final_top1": "「",
+      "round1_final_top1_prob": 0.4658,
+      "max_abs_diff_direct_vs_real": 1.239776611328125e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "早上好",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "早上好",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T2_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "玉",
+          0.0975
+        ],
+        [
+          "大",
+          0.0499
+        ],
+        [
+          "太",
+          0.0417
+        ],
+        [
+          "�",
+          0.0364
+        ],
+        [
+          "台",
+          0.0312
+        ]
+      ],
+      "real_top1_prob": 0.0975,
+      "round1_final_top1": "大",
+      "round1_final_top1_prob": 0.1058,
+      "max_abs_diff_direct_vs_real": 1.3828277587890625e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "玉山",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "玉山",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T2_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "1",
+          0.2755
+        ],
+        [
+          "3",
+          0.1485
+        ],
+        [
+          "2",
+          0.1331
+        ],
+        [
+          "約",
+          0.0782
+        ],
+        [
+          "8",
+          0.07
+        ]
+      ],
+      "real_top1_prob": 0.2755,
+      "round1_final_top1": "1",
+      "round1_final_top1_prob": 0.3955,
+      "max_abs_diff_direct_vs_real": 1.33514404296875e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "100000公里/秒",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "100000公里每秒",
+      "verdict_rep_penalty_1.0": "WRONG"
+    },
+    {
+      "id": "T3_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "3",
+          0.4877
+        ],
+        [
+          "1",
+          0.1836
+        ],
+        [
+          "2",
+          0.169
+        ],
+        [
+          "4",
+          0.0977
+        ],
+        [
+          "5",
+          0.0394
+        ]
+      ],
+      "real_top1_prob": 0.4877,
+      "round1_final_top1": "1",
+      "round1_final_top1_prob": 0.4052,
+      "max_abs_diff_direct_vs_real": 1.33514404296875e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "3",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "3",
+      "verdict_rep_penalty_1.0": "WRONG"
+    },
+    {
+      "id": "T3_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "�",
+          0.4654
+        ],
+        [
+          "金",
+          0.0561
+        ],
+        [
+          "碳",
+          0.0338
+        ],
+        [
+          "锂",
+          0.0241
+        ],
+        [
+          "�",
+          0.024
+        ]
+      ],
+      "real_top1_prob": 0.4654,
+      "round1_final_top1": "�",
+      "round1_final_top1_prob": 0.3571,
+      "max_abs_diff_direct_vs_real": 1.33514404296875e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "鉝元素",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "鉝元素",
+      "verdict_rep_penalty_1.0": "WRONG"
+    },
+    {
+      "id": "T4_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "球",
+          0.1734
+        ],
+        [
+          "5",
+          0.1727
+        ],
+        [
+          "1",
+          0.1579
+        ],
+        [
+          "2",
+          0.1049
+        ],
+        [
+          "3",
+          0.099
+        ]
+      ],
+      "real_top1_prob": 0.1734,
+      "round1_final_top1": "1",
+      "round1_final_top1_prob": 0.2914,
+      "max_abs_diff_direct_vs_real": 1.33514404296875e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "50元",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "球棒 50 元。",
+      "verdict_rep_penalty_1.0": "WRONG"
+    },
+    {
+      "id": "T4_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "1",
+          0.2647
+        ],
+        [
+          "2",
+          0.1798
+        ],
+        [
+          "3",
+          0.1256
+        ],
+        [
+          "5",
+          0.0882
+        ],
+        [
+          "4",
+          0.0808
+        ]
+      ],
+      "real_top1_prob": 0.2647,
+      "round1_final_top1": "1",
+      "round1_final_top1_prob": 0.3705,
+      "max_abs_diff_direct_vs_real": 1.33514404296875e-05,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "200分钟",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "1000分钟",
+      "verdict_rep_penalty_1.0": "WRONG"
+    }
+  ],
+  "kb_injection": [
+    {
+      "id": "T2_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "玉",
+          0.9977
+        ],
+        [
+          "台",
+          0.0003
+        ],
+        [
+          "大",
+          0.0002
+        ],
+        [
+          "台灣",
+          0.0001
+        ],
+        [
+          "台北",
+          0.0001
+        ]
+      ],
+      "real_top1_prob": 0.9977,
+      "round1_final_top1": "玉",
+      "round1_final_top1_prob": 0.905,
+      "max_abs_diff_direct_vs_real": 1.430511474609375e-05,
+      "first_layer_top1_matches_and_ge_90pct": 24,
+      "output_rep_penalty_1.1": "玉山",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "玉山",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T2_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "3",
+          0.9944
+        ],
+        [
+          "2",
+          0.0019
+        ],
+        [
+          "約",
+          0.0011
+        ],
+        [
+          "1",
+          0.0006
+        ],
+        [
+          "6",
+          0.0004
+        ]
+      ],
+      "real_top1_prob": 0.9944,
+      "round1_final_top1": "3",
+      "round1_final_top1_prob": 0.9451,
+      "max_abs_diff_direct_vs_real": 1.239776611328125e-05,
+      "first_layer_top1_matches_and_ge_90pct": 23,
+      "output_rep_penalty_1.1": "30",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "30",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T3_1",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "6",
+          0.7161
+        ],
+        [
+          "4",
+          0.1583
+        ],
+        [
+          "3",
+          0.0608
+        ],
+        [
+          "5",
+          0.0283
+        ],
+        [
+          "2",
+          0.0201
+        ]
+      ],
+      "real_top1_prob": 0.7161,
+      "round1_final_top1": "6",
+      "round1_final_top1_prob": 0.2436,
+      "max_abs_diff_direct_vs_real": 1.3828277587890625e-05,
+      "first_layer_top1_matches_and_ge_90pct": 23,
+      "output_rep_penalty_1.1": "4",
+      "verdict_rep_penalty_1.1": "WRONG",
+      "output_rep_penalty_1.0": "6",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    },
+    {
+      "id": "T3_2",
+      "num_layers": 24,
+      "real_top5": [
+        [
+          "金",
+          0.8523
+        ],
+        [
+          "元素",
+          0.0447
+        ],
+        [
+          "原子",
+          0.0072
+        ],
+        [
+          "Au",
+          0.007
+        ],
+        [
+          "�",
+          0.0061
+        ]
+      ],
+      "real_top1_prob": 0.8523,
+      "round1_final_top1": "金",
+      "round1_final_top1_prob": 0.5481,
+      "max_abs_diff_direct_vs_real": 9.5367431640625e-06,
+      "first_layer_top1_matches_and_ge_90pct": null,
+      "output_rep_penalty_1.1": "金",
+      "verdict_rep_penalty_1.1": "CORRECT",
+      "output_rep_penalty_1.0": "金",
+      "verdict_rep_penalty_1.0": "CORRECT"
+    }
+  ],
+  "parallel": {
+    "control_no_pairs": {
+      "top1_preserved": "8/8",
+      "mean_kl": 0.0,
+      "cases": [
+        {
+          "id": "T1_1",
+          "kl": 0.0,
+          "same": true
+        },
+        {
+          "id": "T1_2",
+          "kl": 0.0,
+          "same": true
+        },
+        {
+          "id": "T2_1",
+          "kl": -0.0,
+          "same": true
+        },
+        {
+          "id": "T2_2",
+          "kl": 0.0,
+          "same": true
+        },
+        {
+          "id": "T3_1",
+          "kl": 0.0,
+          "same": true
+        },
+        {
+          "id": "T3_2",
+          "kl": -0.0,
+          "same": true
+        },
+        {
+          "id": "T4_1",
+          "kl": 0.0,
+          "same": true
+        },
+        {
+          "id": "T4_2",
+          "kl": -0.0,
+          "same": true
+        }
+      ]
+    },
+    "1_pair": {
+      "top1_preserved": "5/8",
+      "mean_kl": 0.3882,
+      "cases": [
+        {
+          "id": "T1_1",
+          "kl": 0.0579,
+          "same": true
+        },
+        {
+          "id": "T1_2",
+          "kl": 0.1648,
+          "same": true
+        },
+        {
+          "id": "T2_1",
+          "kl": 0.4559,
+          "same": false
+        },
+        {
+          "id": "T2_2",
+          "kl": 0.1312,
+          "same": true
+        },
+        {
+          "id": "T3_1",
+          "kl": 0.1786,
+          "same": false
+        },
+        {
+          "id": "T3_2",
+          "kl": 0.9704,
+          "same": false
+        },
+        {
+          "id": "T4_1",
+          "kl": 0.8441,
+          "same": true
+        },
+        {
+          "id": "T4_2",
+          "kl": 0.3029,
+          "same": true
+        }
+      ]
+    },
+    "2_pairs": {
+      "top1_preserved": "2/8",
+      "mean_kl": 2.4254,
+      "cases": [
+        {
+          "id": "T1_1",
+          "kl": 4.2584,
+          "same": false
+        },
+        {
+          "id": "T1_2",
+          "kl": 0.6134,
+          "same": false
+        },
+        {
+          "id": "T2_1",
+          "kl": 3.5697,
+          "same": false
+        },
+        {
+          "id": "T2_2",
+          "kl": 2.6658,
+          "same": false
+        },
+        {
+          "id": "T3_1",
+          "kl": 1.3966,
+          "same": false
+        },
+        {
+          "id": "T3_2",
+          "kl": 1.2153,
+          "same": false
+        },
+        {
+          "id": "T4_1",
+          "kl": 2.9128,
+          "same": true
+        },
+        {
+          "id": "T4_2",
+          "kl": 2.7712,
+          "same": true
+        }
+      ]
+    },
+    "4_pairs_round1": {
+      "top1_preserved": "1/8",
+      "mean_kl": 4.4527,
+      "cases": [
+        {
+          "id": "T1_1",
+          "kl": 6.3428,
+          "same": false
+        },
+        {
+          "id": "T1_2",
+          "kl": 0.8147,
+          "same": false
+        },
+        {
+          "id": "T2_1",
+          "kl": 6.8471,
+          "same": false
+        },
+        {
+          "id": "T2_2",
+          "kl": 3.7541,
+          "same": false
+        },
+        {
+          "id": "T3_1",
+          "kl": 4.985,
+          "same": false
+        },
+        {
+          "id": "T3_2",
+          "kl": 6.4645,
+          "same": false
+        },
+        {
+          "id": "T4_1",
+          "kl": 3.8744,
+          "same": false
+        },
+        {
+          "id": "T4_2",
+          "kl": 2.5386,
+          "same": true
+        }
+      ]
+    }
+  },
+  "rescore_round1": [
+    {
+      "id": "T1_1",
+      "output": "2",
+      "stored": "CORRECT",
+      "rescored": "CORRECT"
+    },
+    {
+      "id": "T1_2",
+      "output": "早上好",
+      "stored": "CORRECT",
+      "rescored": "CORRECT"
+    },
+    {
+      "id": "T2_1",
+      "output": "玉山",
+      "stored": "CORRECT",
+      "rescored": "CORRECT"
+    },
+    {
+      "id": "T2_2",
+      "output": "100000公里/秒",
+      "stored": "WRONG",
+      "rescored": "WRONG"
+    },
+    {
+      "id": "T3_1",
+      "output": "3",
+      "stored": "WRONG",
+      "rescored": "WRONG"
+    },
+    {
+      "id": "T3_2",
+      "output": "鉝元素",
+      "stored": "WRONG",
+      "rescored": "WRONG"
+    },
+    {
+      "id": "T4_1",
+      "output": "50元",
+      "stored": "CORRECT",
+      "rescored": "WRONG"
+    },
+    {
+      "id": "T4_2",
+      "output": "200分钟",
+      "stored": "WRONG",
+      "rescored": "WRONG"
+    }
+  ]
+}
