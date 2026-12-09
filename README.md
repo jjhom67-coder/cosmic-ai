@@ -33,3 +33,4 @@
 - `vertical_router_prototype.py`：分級垂直路由原型
 - `results_qwen05b.json` / `results_kb_injection.json`：第一輪實測原始數據
 - `verify_round2.py` / `results_round2_verify.json`：Claude 第二輪的「量尺校正」重跑（重複懲罰、把握度算法、平行實驗對照組、計分器重算）
+- `exam/`：100 題正式考卷、計分器和每次考試的成績單（說明見 [`exam/README.md`](./exam/README.md)）

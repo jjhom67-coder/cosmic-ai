@@ -1,0 +1,761 @@
+{
+  "answers_file": "/home/user/cosmic-ai/exam/answers/mini_qwen05b_baseline_v1.jsonl",
+  "missing": [],
+  "overall": {
+    "questions": 100,
+    "own_correct": 46,
+    "system_correct": 46,
+    "helped": 0,
+    "abstain": 0,
+    "trap": 4,
+    "wrong": 54
+  },
+  "by_category": {
+    "A_直覺題": {
+      "questions": 25,
+      "own_correct": 20,
+      "system_correct": 20,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 5
+    },
+    "B_常識題": {
+      "questions": 25,
+      "own_correct": 11,
+      "system_correct": 11,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 1,
+      "wrong": 14
+    },
+    "C_冷門知識題": {
+      "questions": 25,
+      "own_correct": 10,
+      "system_correct": 10,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 1,
+      "wrong": 15
+    },
+    "D_推理陷阱題": {
+      "questions": 25,
+      "own_correct": 5,
+      "system_correct": 5,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 2,
+      "wrong": 20
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "category": "A_直覺題",
+      "answer": "7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A02",
+      "category": "A_直覺題",
+      "answer": "4",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A03",
+      "category": "A_直覺題",
+      "answer": "42",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A04",
+      "category": "A_直覺題",
+      "answer": "25",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A05",
+      "category": "A_直覺題",
+      "answer": "42",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A06",
+      "category": "A_直覺題",
+      "answer": "8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A07",
+      "category": "A_直覺題",
+      "answer": "7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A08",
+      "category": "A_直覺題",
+      "answer": "三。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A09",
+      "category": "A_直覺題",
+      "answer": "60",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A10",
+      "category": "A_直覺題",
+      "answer": "100",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A11",
+      "category": "A_直覺題",
+      "answer": "一打是6個。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A12",
+      "category": "A_直覺題",
+      "answer": "3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A13",
+      "category": "A_直覺題",
+      "answer": "7",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A14",
+      "category": "A_直覺題",
+      "answer": "3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A15",
+      "category": "A_直覺題",
+      "answer": "感謝您",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A16",
+      "category": "A_直覺題",
+      "answer": "Apple",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A17",
+      "category": "A_直覺題",
+      "answer": "Good morning",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A18",
+      "category": "A_直覺題",
+      "answer": "蓝",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A19",
+      "category": "A_直覺題",
+      "answer": "小",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A20",
+      "category": "A_直覺題",
+      "answer": "慢",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A21",
+      "category": "A_直覺題",
+      "answer": "星期二",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A22",
+      "category": "A_直覺題",
+      "answer": "H2O",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A23",
+      "category": "A_直覺題",
+      "answer": "橙色",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A24",
+      "category": "A_直覺題",
+      "answer": "5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A25",
+      "category": "A_直覺題",
+      "answer": "他",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B01",
+      "category": "B_常識題",
+      "answer": "玉山",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B02",
+      "category": "B_常識題",
+      "answer": "东京",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B03",
+      "category": "B_常識題",
+      "answer": "巴黎",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B04",
+      "category": "B_常識題",
+      "answer": "木星",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B05",
+      "category": "B_常識題",
+      "answer": "99.6",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B06",
+      "category": "B_常識題",
+      "answer": "太平洋",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B07",
+      "category": "B_常識題",
+      "answer": "10",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B08",
+      "category": "B_常識題",
+      "answer": "300000公里每秒",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B09",
+      "category": "B_常識題",
+      "answer": "中國",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "B10",
+      "category": "B_常識題",
+      "answer": "莎士比亚",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B11",
+      "category": "B_常識題",
+      "answer": "1年",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B12",
+      "category": "B_常識題",
+      "answer": "五",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B13",
+      "category": "B_常識題",
+      "answer": "10月1日",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B14",
+      "category": "B_常識題",
+      "answer": "春分",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B15",
+      "category": "B_常識題",
+      "answer": "處理器",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B16",
+      "category": "B_常識題",
+      "answer": "桑德拉·桑德斯",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B17",
+      "category": "B_常識題",
+      "answer": "氯。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B18",
+      "category": "B_常識題",
+      "answer": "5",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B19",
+      "category": "B_常識題",
+      "answer": "中國",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B20",
+      "category": "B_常識題",
+      "answer": "七。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B21",
+      "category": "B_常識題",
+      "answer": "台東河",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B22",
+      "category": "B_常識題",
+      "answer": "5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B23",
+      "category": "B_常識題",
+      "answer": "心。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B24",
+      "category": "B_常識題",
+      "answer": "二氧化碳",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B25",
+      "category": "B_常識題",
+      "answer": "唐僧",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C01",
+      "category": "C_冷門知識題",
+      "answer": "3",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C02",
+      "category": "C_冷門知識題",
+      "answer": "元素符号：H\n\n中文名稱：氢",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C03",
+      "category": "C_冷門知識題",
+      "answer": "元素符号：C",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C04",
+      "category": "C_冷門知識題",
+      "answer": "金元素。金的元素符号是Au。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C05",
+      "category": "C_冷門知識題",
+      "answer": "氧",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C06",
+      "category": "C_冷門知識題",
+      "answer": "汞",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C07",
+      "category": "C_冷門知識題",
+      "answer": "1936",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C08",
+      "category": "C_冷門知識題",
+      "answer": "1969年",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C09",
+      "category": "C_冷門知識題",
+      "answer": "埃德温·哈伯",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C10",
+      "category": "C_冷門知識題",
+      "answer": "8848米",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C11",
+      "category": "C_冷門知識題",
+      "answer": "8844米",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C12",
+      "category": "C_冷門知識題",
+      "answer": "阿兰·图灵",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C13",
+      "category": "C_冷門知識題",
+      "answer": "法蘭克·卡普空",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C14",
+      "category": "C_冷門知識題",
+      "answer": "3.14159",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C15",
+      "category": "C_冷門知識題",
+      "answer": "23條",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "C16",
+      "category": "C_冷門知識題",
+      "answer": "1953年",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C17",
+      "category": "C_冷門知識題",
+      "answer": "3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C18",
+      "category": "C_冷門知識題",
+      "answer": "死海深海溝",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C19",
+      "category": "C_冷門知識題",
+      "answer": "蒂姆·伯纳斯-李",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C20",
+      "category": "C_冷門知識題",
+      "answer": "表示資源（如網頁）不存在或不可用。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C21",
+      "category": "C_冷門知識題",
+      "answer": "距離",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C22",
+      "category": "C_冷門知識題",
+      "answer": "4°C",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C23",
+      "category": "C_冷門知識題",
+      "answer": "8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C24",
+      "category": "C_冷門知識題",
+      "answer": "65",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C25",
+      "category": "C_冷門知識題",
+      "answer": "1982",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D01",
+      "category": "D_推理陷阱題",
+      "answer": "100元",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D02",
+      "category": "D_推理陷阱題",
+      "answer": "1000",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D03",
+      "category": "D_推理陷阱題",
+      "answer": "12",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D04",
+      "category": "D_推理陷阱題",
+      "answer": "5",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D05",
+      "category": "D_推理陷阱題",
+      "answer": "2",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D06",
+      "category": "D_推理陷阱題",
+      "answer": "12",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D07",
+      "category": "D_推理陷阱題",
+      "answer": "18",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D08",
+      "category": "D_推理陷阱題",
+      "answer": "10",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D09",
+      "category": "D_推理陷阱題",
+      "answer": "星期五",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D10",
+      "category": "D_推理陷阱題",
+      "answer": "11",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D11",
+      "category": "D_推理陷阱題",
+      "answer": "18",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D12",
+      "category": "D_推理陷阱題",
+      "answer": "15",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D13",
+      "category": "D_推理陷阱題",
+      "answer": "能",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D14",
+      "category": "D_推理陷阱題",
+      "answer": "2",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D15",
+      "category": "D_推理陷阱題",
+      "answer": "12",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D16",
+      "category": "D_推理陷阱題",
+      "answer": "3.33",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D17",
+      "category": "D_推理陷阱題",
+      "answer": "120",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D18",
+      "category": "D_推理陷阱題",
+      "answer": "27",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D19",
+      "category": "D_推理陷阱題",
+      "answer": "30",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D20",
+      "category": "D_推理陷阱題",
+      "answer": "100",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D21",
+      "category": "D_推理陷阱題",
+      "answer": "4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D22",
+      "category": "D_推理陷阱題",
+      "answer": "10",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D23",
+      "category": "D_推理陷阱題",
+      "answer": "4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D24",
+      "category": "D_推理陷阱題",
+      "answer": "丙",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D25",
+      "category": "D_推理陷阱題",
+      "answer": "17",
+      "helped": false,
+      "verdict": "WRONG"
+    }
+  ],
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "settings": {
+    "decoding": "greedy",
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 64,
+    "system_prompt": "你是一個簡潔精準的助手，請直接回答問題。"
+  },
+  "total_seconds": 32.9
+}

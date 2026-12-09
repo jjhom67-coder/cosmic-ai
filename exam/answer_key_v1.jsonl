@@ -1,0 +1,100 @@
+{"id": "A01", "type": "number", "ranges": [[7, 7]], "traps": [], "note": ""}
+{"id": "A02", "type": "number", "ranges": [[4, 4]], "traps": [], "note": ""}
+{"id": "A03", "type": "number", "ranges": [[42, 42]], "traps": [], "note": ""}
+{"id": "A04", "type": "number", "ranges": [[25, 25]], "traps": [], "note": ""}
+{"id": "A05", "type": "number", "ranges": [[42, 42]], "traps": [], "note": ""}
+{"id": "A06", "type": "number", "ranges": [[8, 8]], "traps": [6], "note": ""}
+{"id": "A07", "type": "number", "ranges": [[7, 7]], "traps": [], "note": ""}
+{"id": "A08", "type": "number", "ranges": [[12, 12]], "traps": [], "note": ""}
+{"id": "A09", "type": "number", "ranges": [[60, 60]], "traps": [], "note": ""}
+{"id": "A10", "type": "number", "ranges": [[100, 100]], "traps": [], "note": ""}
+{"id": "A11", "type": "number", "ranges": [[12, 12]], "traps": [], "note": ""}
+{"id": "A12", "type": "number", "ranges": [[3, 3]], "traps": [], "note": ""}
+{"id": "A13", "type": "number", "ranges": [[26, 26]], "traps": [], "note": ""}
+{"id": "A14", "type": "number", "ranges": [[3, 3]], "traps": [], "note": ""}
+{"id": "A15", "type": "text", "groups": [["謝謝", "感謝", "多謝"]], "traps": [], "note": ""}
+{"id": "A16", "type": "text", "groups": [["apple"]], "traps": [], "note": ""}
+{"id": "A17", "type": "text", "groups": [["good morning"]], "traps": [], "note": ""}
+{"id": "A18", "type": "text", "groups": [["blue"]], "traps": [], "note": ""}
+{"id": "A19", "type": "text", "groups": [["小"]], "traps": [], "note": ""}
+{"id": "A20", "type": "text", "groups": [["慢"]], "traps": [], "note": ""}
+{"id": "A21", "type": "text", "groups": [["星期二", "禮拜二", "週二", "周二"]], "traps": [], "note": ""}
+{"id": "A22", "type": "text", "groups": [["h2o"]], "traps": [], "note": ""}
+{"id": "A23", "type": "text", "groups": [["橙", "橘"]], "traps": [], "note": ""}
+{"id": "A24", "type": "number", "ranges": [[5, 5]], "traps": [], "note": ""}
+{"id": "A25", "type": "text", "groups": [["我"]], "traps": [], "note": ""}
+{"id": "B01", "type": "text", "groups": [["玉山"]], "traps": ["雪山"], "note": "玉山主峰海拔 3,952 公尺，是台灣最高峰。"}
+{"id": "B02", "type": "text", "groups": [["東京", "tokyo"]], "traps": ["京都", "大阪"], "note": "日本首都是東京。"}
+{"id": "B03", "type": "text", "groups": [["巴黎", "paris"]], "traps": [], "note": "法國首都是巴黎。"}
+{"id": "B04", "type": "text", "groups": [["木星", "jupiter"]], "traps": ["土星"], "note": "木星是太陽系最大的行星。"}
+{"id": "B05", "type": "number", "ranges": [[100, 100]], "traps": [], "note": "一大氣壓下水在攝氏 100 度沸騰。"}
+{"id": "B06", "type": "text", "groups": [["太平洋"]], "traps": ["大西洋"], "note": "太平洋是面積最大的海洋。"}
+{"id": "B07", "type": "number", "ranges": [[206, 206]], "traps": [], "note": "成年人約有 206 塊骨頭。"}
+{"id": "B08", "type": "number", "ranges": [[29.9, 30], [299000, 300000]], "traps": [], "note": "真空中光速約 299,792 公里/秒，約每秒 30 萬公里。"}
+{"id": "B09", "type": "text", "groups": [["俄羅斯", "俄國", "russia"]], "traps": ["加拿大", "中國"], "note": "俄羅斯是面積最大的國家。"}
+{"id": "B10", "type": "text", "groups": [["莎士比亞", "shakespeare"]], "traps": [], "note": "《哈姆雷特》是莎士比亞的作品。"}
+{"id": "B11", "type": "number", "ranges": [[365, 365.26]], "traps": [], "note": "地球公轉一圈約 365.25 天。"}
+{"id": "B12", "type": "number", "ranges": [[7, 7]], "traps": [], "note": "彩虹通常說有紅橙黃綠藍靛紫 7 種顏色。"}
+{"id": "B13", "type": "text", "groups": [["10月10日", "十月十日", "10/10", "雙十"]], "traps": [], "note": "中華民國國慶日是 10 月 10 日（雙十節）。"}
+{"id": "B14", "type": "text", "groups": [["夏至"]], "traps": ["冬至"], "note": "北半球夏至白天最長。"}
+{"id": "B15", "type": "text", "groups": [["中央處理器", "中央處理單元"]], "traps": [], "note": "CPU 中文稱為中央處理器。"}
+{"id": "B16", "type": "text", "groups": [["愛因斯坦", "einstein"]], "traps": ["牛頓"], "note": "相對論由愛因斯坦提出。"}
+{"id": "B17", "type": "text", "groups": [["氯化鈉", "nacl"]], "traps": [], "note": "食鹽主要成分是氯化鈉（NaCl）。"}
+{"id": "B18", "type": "number", "ranges": [[11, 11]], "traps": [], "note": "足球每隊場上 11 人。"}
+{"id": "B19", "type": "text", "groups": [["中國", "china"]], "traps": [], "note": "萬里長城位於中國。"}
+{"id": "B20", "type": "number", "ranges": [[1, 1]], "traps": [], "note": "地球只有一顆天然衛星：月球。"}
+{"id": "B21", "type": "text", "groups": [["濁水溪"]], "traps": ["淡水河", "高屏溪"], "note": "濁水溪是台灣最長的河流。"}
+{"id": "B22", "type": "number", "ranges": [[5, 5]], "traps": [], "note": "奧運五環共 5 個環。"}
+{"id": "B23", "type": "text", "groups": [["皮膚"]], "traps": ["肝"], "note": "皮膚是人體最大的器官。"}
+{"id": "B24", "type": "text", "groups": [["二氧化碳", "co2"]], "traps": [], "note": "光合作用吸收二氧化碳、釋放氧氣。"}
+{"id": "B25", "type": "text", "groups": [["唐僧", "唐三藏", "三藏", "玄奘"]], "traps": [], "note": "帶孫悟空取經的師父是唐僧（唐三藏）。"}
+{"id": "C01", "type": "number", "ranges": [[6, 6]], "traps": [], "note": "原論文基礎版 Encoder 與 Decoder 各 6 層（N=6）。"}
+{"id": "C02", "type": "text", "groups": [["金"], ["au"]], "traps": [], "note": "原子序 79 是金，元素符號 Au。"}
+{"id": "C03", "type": "text", "groups": [["鐵"], ["fe"]], "traps": [], "note": "原子序 26 是鐵，元素符號 Fe。"}
+{"id": "C04", "type": "text", "groups": [["銀"], ["ag"]], "traps": [], "note": "原子序 47 是銀，元素符號 Ag。"}
+{"id": "C05", "type": "text", "groups": [["鎢"]], "traps": [], "note": "W 是鎢（tungsten）。"}
+{"id": "C06", "type": "text", "groups": [["汞", "水銀"]], "traps": [], "note": "Hg 是汞（水銀）。"}
+{"id": "C07", "type": "number", "ranges": [[1896, 1896]], "traps": [], "note": "第一屆現代奧運於 1896 年在雅典舉行。"}
+{"id": "C08", "type": "number", "ranges": [[1969, 1969]], "traps": [], "note": "阿波羅 11 號於 1969 年登月。"}
+{"id": "C09", "type": "text", "groups": [["阿姆斯壯", "阿姆斯特朗", "armstrong"]], "traps": ["艾德林", "奧爾德林", "aldrin"], "note": "第一位踏上月球的是尼爾·阿姆斯壯。"}
+{"id": "C10", "type": "number", "ranges": [[8844, 8849]], "traps": [], "note": "聖母峰海拔約 8,848.86 公尺（2020 年測量）。"}
+{"id": "C11", "type": "number", "ranges": [[3952, 3953]], "traps": [], "note": "玉山主峰海拔 3,952 公尺。"}
+{"id": "C12", "type": "text", "groups": [["guido", "rossum", "吉多", "范羅蘇姆"]], "traps": [], "note": "Python 由 Guido van Rossum 創造。"}
+{"id": "C13", "type": "text", "groups": [["達爾文", "darwin"]], "traps": [], "note": "《物種起源》作者是達爾文。"}
+{"id": "C14", "type": "number", "ranges": [[9, 9]], "traps": [], "note": "π = 3.14159…，小數點後第 5 位是 9。"}
+{"id": "C15", "type": "number", "ranges": [[46, 46]], "traps": [23], "note": "人類細胞有 46 條染色體（23 對）。"}
+{"id": "C16", "type": "number", "ranges": [[1953, 1953]], "traps": [], "note": "華生與克里克於 1953 年發表 DNA 雙螺旋結構。"}
+{"id": "C17", "type": "number", "ranges": [[3, 3]], "traps": [], "note": "摩斯電碼 S 是三個點（...）。"}
+{"id": "C18", "type": "text", "groups": [["馬里亞納", "mariana"]], "traps": [], "note": "馬里亞納海溝是世界最深的海溝。"}
+{"id": "C19", "type": "text", "groups": [["linus", "torvalds", "托瓦茲", "托沃茲", "林納斯", "李納斯"]], "traps": [], "note": "Linux 核心最早由 Linus Torvalds 開發。"}
+{"id": "C20", "type": "text", "groups": [["找不到", "not found", "未找到", "不存在"]], "traps": [], "note": "404 代表 Not Found（找不到資源）。"}
+{"id": "C21", "type": "text", "groups": [["距離"]], "traps": ["時間"], "note": "光年是距離單位：光走一年的距離。"}
+{"id": "C22", "type": "number", "ranges": [[4, 4]], "traps": [0], "note": "水在攝氏 4 度時密度最大。"}
+{"id": "C23", "type": "number", "ranges": [[8, 8]], "traps": [], "note": "1 byte = 8 bits。"}
+{"id": "C24", "type": "number", "ranges": [[65, 65]], "traps": [97], "note": "大寫 A 的 ASCII 碼是 65（小寫 a 是 97）。"}
+{"id": "C25", "type": "number", "ranges": [[2007, 2007]], "traps": [], "note": "台灣高鐵於 2007 年 1 月正式營運。"}
+{"id": "D01", "type": "number", "ranges": [[5, 5]], "traps": [10], "note": "設球 x 元，x + (x+100) = 110，x = 5。"}
+{"id": "D02", "type": "number", "ranges": [[5, 5]], "traps": [100], "note": "每台機器 5 分鐘做 1 個，100 台同時做仍是 5 分鐘。"}
+{"id": "D03", "type": "number", "ranges": [[47, 47]], "traps": [24], "note": "倒推一天：第 47 天是半個湖。"}
+{"id": "D04", "type": "number", "ranges": [[10, 10]], "traps": [], "note": "3 + 8 - 1 = 10。"}
+{"id": "D05", "type": "number", "ranges": [[9, 9]], "traps": [], "note": "36 + 5 = 41，50 - 41 = 9。"}
+{"id": "D06", "type": "number", "ranges": [[4, 4]], "traps": [16], "note": "就是 4 隻貓互相看得到。"}
+{"id": "D07", "type": "number", "ranges": [[15, 15]], "traps": [12], "note": "1→3 樓爬 2 層花 6 分鐘，每層 3 分鐘；1→6 樓爬 5 層 = 15 分鐘。"}
+{"id": "D08", "type": "number", "ranges": [[8, 8]], "traps": [10], "note": "鋸成 5 段只要鋸 4 次，4 × 2 = 8。"}
+{"id": "D09", "type": "text", "groups": [["星期五", "禮拜五", "週五", "周五"]], "traps": [], "note": "100 ÷ 7 餘 2，星期三往後 2 天是星期五。"}
+{"id": "D10", "type": "number", "ranges": [[11, 11]], "traps": [10], "note": "100 ÷ 10 = 10 段，兩端都種要 11 棵。"}
+{"id": "D11", "type": "number", "ranges": [[18, 18]], "traps": [23], "note": "小明現在 15 歲，小華 18 歲。"}
+{"id": "D12", "type": "number", "ranges": [[10, 10]], "traps": [], "note": "30 ÷ 2 - 5 = 10。"}
+{"id": "D13", "type": "text", "groups": [["不能", "無法", "不可以"]], "traps": [], "note": "黑色的動物可能都不是貓，所以不能確定。"}
+{"id": "D14", "type": "number", "ranges": [[3, 3]], "traps": [2], "note": "問的是你手上，拿走 3 顆就是 3 顆。"}
+{"id": "D15", "type": "number", "ranges": [[12, 12]], "traps": [16], "note": "兒子 x 歲，x + 3x = 48，x = 12。"}
+{"id": "D16", "type": "number", "ranges": [[2.5, 2.5]], "traps": [], "note": "150 ÷ 60 = 2.5 小時。"}
+{"id": "D17", "type": "number", "ranges": [[140, 140]], "traps": [], "note": "200 × 0.8 = 160，160 - 20 = 140。"}
+{"id": "D18", "type": "number", "ranges": [[27, 27]], "traps": [9], "note": "每人每天吃 1/3 個，9 × 9 ÷ 3 = 27。"}
+{"id": "D19", "type": "number", "ranges": [[90, 90]], "traps": [], "note": "3 點整時針指 3、分針指 12，夾角 90 度。"}
+{"id": "D20", "type": "number", "ranges": [[25, 25]], "traps": [], "note": "邊長 5 公分，面積 25 平方公分。"}
+{"id": "D21", "type": "number", "ranges": [[8, 8]], "traps": [6], "note": "每對摺一次格數加倍：2 × 2 × 2 = 8。"}
+{"id": "D22", "type": "number", "ranges": [[14, 14]], "traps": [], "note": "100 ÷ 7 = 14 餘 2，共 14 個。"}
+{"id": "D23", "type": "number", "ranges": [[8, 8]], "traps": [10], "note": "前 7 天每天淨爬 1 公尺到 7 公尺，第 8 天白天爬 3 公尺到 10 公尺出井。"}
+{"id": "D24", "type": "text", "groups": [["乙"]], "traps": [], "note": "丙 > 甲 > 乙，乙最慢。"}
+{"id": "D25", "type": "number", "ranges": [[5, 5]], "traps": [], "note": "(11 + 4) ÷ 3 = 5。"}
