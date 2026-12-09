@@ -1,0 +1,100 @@
+{"id": "A01", "answer": "答案：7", "ms": 572, "agreement": 1.0, "note_ids": [], "samples": ["7", "7", "7", "7", "7"]}
+{"id": "A02", "answer": "答案：4", "ms": 622, "agreement": 1.0, "note_ids": [], "samples": ["4", "4", "4", "4", "4"]}
+{"id": "A03", "answer": "答案：42", "ms": 763, "agreement": 1.0, "note_ids": [], "samples": ["42", "42", "42", "42", "42"]}
+{"id": "A04", "answer": "答案：25", "ms": 838, "agreement": 1.0, "note_ids": [], "samples": ["25", "25", "25", "25", "25"]}
+{"id": "A05", "answer": "答案：42", "ms": 721, "agreement": 1.0, "note_ids": [], "samples": ["42", "42", "42", "42", "42"]}
+{"id": "A06", "answer": "答案：8", "ms": 687, "agreement": 1.0, "note_ids": [], "samples": ["8", "8", "8", "8", "8"]}
+{"id": "A07", "answer": "答案：7", "ms": 776, "agreement": 1.0, "note_ids": [], "samples": ["7", "7", "7", "7", "7"]}
+{"id": "A08", "answer": "答案：2", "ms": 813, "agreement": 0.6, "note_ids": [], "samples": ["三", "2", "2", "12", "2"]}
+{"id": "A09", "answer": "答案：60", "ms": 896, "agreement": 0.6, "note_ids": [], "samples": ["60", "60", "30", "30", "60"]}
+{"id": "A10", "answer": "答案：100", "ms": 1882, "agreement": 0.4, "note_ids": [], "samples": ["300", "100", "100", "30.4px", "1米 = 100公分"]}
+{"id": "A11", "answer": "答案：一打是6個。", "ms": 1279, "agreement": 0.8, "note_ids": [], "samples": ["一打是6個。", "一打是6個。", "一打是3個。", "一打是6個。", "一打是6個。"]}
+{"id": "A12", "answer": "答案：三", "ms": 536, "agreement": 1.0, "note_ids": [], "samples": ["三", "3", "3", "3", "3"]}
+{"id": "A13", "answer": "答案：7", "ms": 752, "agreement": 0.6, "note_ids": [], "samples": ["7", "7", "26", "26", "7"]}
+{"id": "A14", "answer": "答案：3", "ms": 655, "agreement": 1.0, "note_ids": [], "samples": ["3", "3", "3", "3", "3"]}
+{"id": "A15", "answer": "答案：謝謝", "ms": 902, "agreement": 0.4, "note_ids": [], "samples": ["謝謝。", "感謝您。", "感謝您", "謝謝", "謝謝"]}
+{"id": "A16", "answer": "答案：Apple", "ms": 570, "agreement": 1.0, "note_ids": [], "samples": ["Apple", "Apple", "Apple", "Apple", "Apple"]}
+{"id": "A17", "answer": "答案：Good morning", "ms": 699, "agreement": 1.0, "note_ids": [], "samples": ["Good morning", "Good morning", "Good morning", "Good morning", "Good morning"]}
+{"id": "A18", "answer": "答案：蓝", "ms": 727, "agreement": 0.6, "note_ids": [], "samples": ["blue", "蓝", "蓝", "蓝", "blue"]}
+{"id": "A19", "answer": "答案：小", "ms": 542, "agreement": 1.0, "note_ids": [], "samples": ["小", "小", "小", "小", "小"]}
+{"id": "A20", "answer": "答案：慢", "ms": 553, "agreement": 1.0, "note_ids": [], "samples": ["慢", "慢", "慢", "慢", "慢"]}
+{"id": "A21", "answer": "答案：星期二。", "ms": 991, "agreement": 1.0, "note_ids": [], "samples": ["星期二。", "星期二", "星期二", "星期二。", "星期二。"]}
+{"id": "A22", "answer": "答案：H2O", "ms": 959, "agreement": 1.0, "note_ids": [], "samples": ["H2O", "H2O", "H2O", "H2O", "H2O"]}
+{"id": "A23", "answer": "答案：橙色", "ms": 788, "agreement": 1.0, "note_ids": [], "samples": ["橙色", "橙色", "橙色", "橙色", "橙色"]}
+{"id": "A24", "answer": "答案：5", "ms": 678, "agreement": 1.0, "note_ids": [], "samples": ["5", "5", "5", "5", "5"]}
+{"id": "A25", "answer": "答案：他", "ms": 651, "agreement": 0.6, "note_ids": [], "samples": ["他", "自己", "他", "他", "自己"]}
+{"id": "B01", "answer": "答案：玉山", "ms": 1030, "agreement": 0.4, "note_ids": [], "samples": ["玉山", "大金門山", "冠英山", "玉山", "冠豸山"]}
+{"id": "B02", "answer": "答案：东京", "ms": 582, "agreement": 1.0, "note_ids": [], "samples": ["东京", "东京", "东京", "东京", "东京"]}
+{"id": "B03", "answer": "答案：巴黎", "ms": 661, "agreement": 1.0, "note_ids": [], "samples": ["巴黎", "巴黎", "巴黎", "巴黎", "巴黎"]}
+{"id": "B04", "answer": "答案：木星", "ms": 899, "agreement": 0.6, "note_ids": [], "samples": ["木星", "水星", "木星", "木星", "冥王星"]}
+{"id": "B05", "answer": "答案：100 Celsius", "ms": 1155, "agreement": 0.6, "note_ids": [], "samples": ["100 Celsius", "99.6", "100", "100", "99.6"]}
+{"id": "B06", "answer": "答案：大西洋", "ms": 872, "agreement": 0.6, "note_ids": [], "samples": ["大西洋", "太平洋", "大西洋", "大西洋", "太平洋"]}
+{"id": "B07", "answer": "答案：20", "ms": 709, "agreement": 0.6, "note_ids": [], "samples": ["10", "20", "20", "十", "20"]}
+{"id": "B08", "answer": "答案：15000公里每秒", "ms": 1940, "agreement": 0.6, "note_ids": [], "samples": ["15000公里每秒", "299792458公里每秒", "300000公里/秒", "15000公里每秒", "15000公里每秒"]}
+{"id": "B09", "answer": "答案：美國", "ms": 582, "agreement": 0.6, "note_ids": [], "samples": ["中國", "美國", "美國", "俄罗斯", "美國"]}
+{"id": "B10", "answer": "答案：莎士比亚", "ms": 829, "agreement": 1.0, "note_ids": [], "samples": ["莎士比亚", "莎士比亚", "莎士比亚", "莎士比亚", "莎士比亚"]}
+{"id": "B11", "answer": "答案：1年", "ms": 783, "agreement": 0.8, "note_ids": [], "samples": ["90天", "1年", "1年", "1年", "1年"]}
+{"id": "B12", "answer": "答案：五。", "ms": 681, "agreement": 0.4, "note_ids": [], "samples": ["三", "七", "五。", "四", "五。"]}
+{"id": "B13", "answer": "答案：10月1日", "ms": 1028, "agreement": 1.0, "note_ids": [], "samples": ["10月1日", "10月1日", "10月1日", "10月1日", "10月1日"]}
+{"id": "B14", "answer": "答案：春分", "ms": 694, "agreement": 0.8, "note_ids": [], "samples": ["春分", "春分", "冬至", "春分", "春分"]}
+{"id": "B15", "answer": "答案：中央處理器", "ms": 769, "agreement": 0.8, "note_ids": [], "samples": ["中央處理器", "中央處理器", "中央處理器", "處理器。", "中央處理器"]}
+{"id": "B16", "answer": "答案：爱因斯坦", "ms": 1421, "agreement": 0.6, "note_ids": [], "samples": ["桑迪·桑德斯", "爱因斯坦", "爱因斯坦", "爱因斯坦", "阿尔伯特·爱因斯坦"]}
+{"id": "B17", "answer": "答案：氯", "ms": 784, "agreement": 0.4, "note_ids": [], "samples": ["氯", "氯。", "氯化钠", "氯", "氯化钠"]}
+{"id": "B18", "answer": "答案：4", "ms": 566, "agreement": 0.4, "note_ids": [], "samples": ["4", "5", "5", "3", "4"]}
+{"id": "B19", "answer": "答案：中國", "ms": 559, "agreement": 0.8, "note_ids": [], "samples": ["河北", "中國", "中國", "中國", "中國"]}
+{"id": "B20", "answer": "答案：七", "ms": 686, "agreement": 0.8, "note_ids": [], "samples": ["七", "七", "7", "七。", "4"]}
+{"id": "B21", "answer": "答案：台東河", "ms": 1651, "agreement": 0.4, "note_ids": [], "samples": ["台東河", "苗栗河", "台東河", "苗栗河", "台湾最長的河流是基隆河。"]}
+{"id": "B22", "answer": "答案：5", "ms": 517, "agreement": 0.8, "note_ids": [], "samples": ["5", "5", "5", "5", "4"]}
+{"id": "B23", "answer": "答案：心。", "ms": 648, "agreement": 0.8, "note_ids": [], "samples": ["肺", "心。", "心。", "心。", "心。"]}
+{"id": "B24", "answer": "答案：二氧化碳", "ms": 1100, "agreement": 1.0, "note_ids": [], "samples": ["二氧化碳", "二氧化碳", "二氧化碳", "二氧化碳（CO2）", "二氧化碳（CO2）"]}
+{"id": "B25", "answer": "答案：唐僧", "ms": 872, "agreement": 0.4, "note_ids": [], "samples": ["唐僧", "唐僧", "菩提祖師", "法海和尚", "悟能。"]}
+{"id": "C01", "answer": "答案：3", "ms": 680, "agreement": 0.6, "note_ids": [], "samples": ["2", "3", "3", "1", "3"]}
+{"id": "C02", "answer": "答案：周期表中，原子序79的元素是鉝元素（Mg）。元素符号是Mg。", "ms": 8583, "agreement": 0.4, "note_ids": [], "samples": ["周期表中，原子序79的元素是鉝元素（Mg）。元素符号是Mg。", "原子序 79 是鉝元素，元素符號為 He。", "金屬元素。金屬元素符号是Au。", "金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。金屬元素。", "元素符号：Li"]}
+{"id": "C03", "answer": "答案：元素符号是：鉝元素。元素名稱是鉝。", "ms": 2720, "agreement": 0.2, "note_ids": [], "samples": ["元素符号是：鉝元素。元素名稱是鉝。", "元素符号：C", "金元素。金元素的元素符号是Au。", "鉝元素。元素符号为H。", "氢元素。"]}
+{"id": "C04", "answer": "答案：原子序数：47", "ms": 3904, "agreement": 0.4, "note_ids": [], "samples": ["金元素。金的元素符号是Au。", "元素符号：鉛\n\n原子序数：47", "標稱原子序號 47，元素的中文名稱是鉝，元素符号是 Hg。", "鋰", "氢。"]}
+{"id": "C05", "answer": "答案：氧", "ms": 569, "agreement": 0.8, "note_ids": [], "samples": ["氧", "碳", "氧", "氧", "氧"]}
+{"id": "C06", "answer": "答案：汞", "ms": 613, "agreement": 1.0, "note_ids": [], "samples": ["汞", "汞", "汞", "汞", "汞"]}
+{"id": "C07", "answer": "答案：1936", "ms": 965, "agreement": 1.0, "note_ids": [], "samples": ["1936", "1936", "1936", "1936", "1936"]}
+{"id": "C08", "answer": "答案：1969年", "ms": 1168, "agreement": 0.6, "note_ids": [], "samples": ["2004年", "2004年", "1969年", "1969年", "1969年"]}
+{"id": "C09", "answer": "答案：阿姆斯特朗", "ms": 1980, "agreement": 0.4, "note_ids": [], "samples": ["艾弗雷德·莱恩·比诺特", "艾登", "阿姆斯特朗", "埃莉诺·科赫尔", "阿姆斯特朗"]}
+{"id": "C10", "answer": "答案：8848米", "ms": 1605, "agreement": 0.6, "note_ids": [], "samples": ["8844米", "8848.86米", "8848米", "8848米", "8848米"]}
+{"id": "C11", "answer": "答案：3,414.6米", "ms": 1544, "agreement": 0.2, "note_ids": [], "samples": ["3,414.6米", "8848.86米", "3840 metres", "4113 metres", "4053.0 metres"]}
+{"id": "C12", "answer": "答案：阿比吉特·贾西·阿达克拉基蒂（Abel K. Aho）", "ms": 3503, "agreement": 0.2, "note_ids": [], "samples": ["阿比吉特·贾西·阿达克拉基蒂（Abel K. Aho）", "艾伦·艾克曼", "阿瑟·里斯", "杨致远", "杨杰"]}
+{"id": "C13", "answer": "答案：李紅文", "ms": 2284, "agreement": 0.2, "note_ids": [], "samples": ["李紅文", "李漢生", "拉斯·阿瑟·布克豪斯", "法蘭克·克勞德·馬丁·塞林格", "歐內斯特·海登豪斯"]}
+{"id": "C14", "answer": "答案：3.14159", "ms": 1488, "agreement": 1.0, "note_ids": [], "samples": ["3.14159", "3.14159", "3.14159", "3.14159", "3.14159"]}
+{"id": "C15", "answer": "答案：4", "ms": 836, "agreement": 0.8, "note_ids": [], "samples": ["4", "4", "4条", "23條", "4"]}
+{"id": "C16", "answer": "答案：1953", "ms": 1095, "agreement": 1.0, "note_ids": [], "samples": ["1953", "1953年", "1953", "1953年", "1953"]}
+{"id": "C17", "answer": "答案：3", "ms": 587, "agreement": 0.8, "note_ids": [], "samples": ["3", "3", "3", "4", "3"]}
+{"id": "C18", "answer": "答案：死海河。", "ms": 1239, "agreement": 0.2, "note_ids": [], "samples": ["死海河。", "馬里亞納海沟", "死海深海溝", "死海海溝", "死海溝"]}
+{"id": "C19", "answer": "答案：蒂姆·伯纳斯-李", "ms": 1584, "agreement": 0.6, "note_ids": [], "samples": ["蒂姆·伯纳斯-李", "蒂姆·伯纳斯·李", "蒂姆·伯纳斯-李", "蒂姆·伯纳斯-李", "Linus Torvalds"]}
+{"id": "C20", "answer": "答案：表示請求的資源不存在或不可用。", "ms": 1800, "agreement": 0.2, "note_ids": [], "samples": ["表示請求的資源不存在或不可用。", "這個HTTP狀態碼表示請求無法被成功處理。", "表示網頁不存在或不可達。", "網頁無法找到指定的資源。", "表示網頁找不到或不可用。"]}
+{"id": "C21", "answer": "答案：距離", "ms": 660, "agreement": 1.0, "note_ids": [], "samples": ["距離", "距離", "距離", "距離", "距離"]}
+{"id": "C22", "answer": "答案：4°C", "ms": 799, "agreement": 0.8, "note_ids": [], "samples": ["4°C", "0度 Celsius", "4°C", "4°C", "4°C"]}
+{"id": "C23", "answer": "答案：8", "ms": 614, "agreement": 0.8, "note_ids": [], "samples": ["8", "1", "8", "8", "8"]}
+{"id": "C24", "answer": "答案：65", "ms": 772, "agreement": 0.6, "note_ids": [], "samples": ["65", "75", "65", "70", "65"]}
+{"id": "C25", "answer": "答案：2008年", "ms": 1176, "agreement": 0.6, "note_ids": [], "samples": ["2008年", "1982年", "2008年", "2008年", "1982年"]}
+{"id": "D01", "answer": "答案：30", "ms": 861, "agreement": 0.4, "note_ids": [], "samples": ["50", "30", "30", "20", "40"]}
+{"id": "D02", "answer": "答案：250", "ms": 1201, "agreement": 0.2, "note_ids": [], "samples": ["250", "1000", "450", "400", "200"]}
+{"id": "D03", "answer": "答案：12", "ms": 887, "agreement": 0.8, "note_ids": [], "samples": ["12", "24", "12", "12", "12"]}
+{"id": "D04", "answer": "答案：5", "ms": 922, "agreement": 0.4, "note_ids": [], "samples": ["5", "5", "7", "7", "6"]}
+{"id": "D05", "answer": "答案：10", "ms": 1049, "agreement": 0.4, "note_ids": [], "samples": ["10", "2", "15", "10", "5"]}
+{"id": "D06", "answer": "答案：6", "ms": 1048, "agreement": 0.6, "note_ids": [], "samples": ["6", "24", "6", "6", "8"]}
+{"id": "D07", "answer": "答案：18", "ms": 881, "agreement": 0.6, "note_ids": [], "samples": ["18", "30", "18", "30", "18"]}
+{"id": "D08", "answer": "答案：10", "ms": 772, "agreement": 1.0, "note_ids": [], "samples": ["10", "10", "10", "10", "10"]}
+{"id": "D09", "answer": "答案：星期五", "ms": 829, "agreement": 0.6, "note_ids": [], "samples": ["星期四", "星期五", "星期五", "星期五。", "星期四。"]}
+{"id": "D10", "answer": "答案：11", "ms": 959, "agreement": 0.2, "note_ids": [], "samples": ["11", "10", "25", "30", "4"]}
+{"id": "D11", "answer": "答案：15", "ms": 814, "agreement": 0.4, "note_ids": [], "samples": ["15", "18", "18", "17", "15"]}
+{"id": "D12", "answer": "答案：15", "ms": 814, "agreement": 1.0, "note_ids": [], "samples": ["15", "15", "15", "15", "15"]}
+{"id": "D13", "answer": "答案：能", "ms": 691, "agreement": 1.0, "note_ids": [], "samples": ["能", "能", "能", "能", "能"]}
+{"id": "D14", "answer": "答案：2", "ms": 693, "agreement": 0.6, "note_ids": [], "samples": ["2", "2", "4", "2", "4"]}
+{"id": "D15", "answer": "答案：12", "ms": 777, "agreement": 1.0, "note_ids": [], "samples": ["12", "12", "12", "12", "12"]}
+{"id": "D16", "answer": "答案：3 經節", "ms": 1173, "agreement": 0.4, "note_ids": [], "samples": ["3 經節", "3.6", "3.33", "3", "3.33"]}
+{"id": "D17", "answer": "答案：120", "ms": 1030, "agreement": 0.6, "note_ids": [], "samples": ["120", "120", "120", "160", "160"]}
+{"id": "D18", "answer": "答案：27", "ms": 1060, "agreement": 0.6, "note_ids": [], "samples": ["27", "162", "27", "36", "27"]}
+{"id": "D19", "answer": "答案：30", "ms": 784, "agreement": 0.6, "note_ids": [], "samples": ["90", "30", "15", "30", "30"]}
+{"id": "D20", "answer": "答案：200", "ms": 915, "agreement": 0.6, "note_ids": [], "samples": ["100", "40", "200", "200", "200"]}
+{"id": "D21", "answer": "答案：4", "ms": 666, "agreement": 0.8, "note_ids": [], "samples": ["4", "4", "4", "4", "3"]}
+{"id": "D22", "answer": "答案：14", "ms": 739, "agreement": 0.6, "note_ids": [], "samples": ["15", "14", "14", "14", "24"]}
+{"id": "D23", "answer": "答案：4", "ms": 979, "agreement": 0.4, "note_ids": [], "samples": ["4", "3", "4", "3", "2"]}
+{"id": "D24", "answer": "答案：丙", "ms": 697, "agreement": 1.0, "note_ids": [], "samples": ["丙", "丙", "丙", "丙", "丙"]}
+{"id": "D25", "answer": "答案：23", "ms": 917, "agreement": 0.4, "note_ids": [], "samples": ["23", "13", "15", "17", "23"]}

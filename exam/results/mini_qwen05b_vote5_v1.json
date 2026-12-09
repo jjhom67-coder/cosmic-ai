@@ -1,0 +1,767 @@
+{
+  "answers_file": "/home/user/cosmic-ai/exam/answers/mini_qwen05b_vote5_v1.jsonl",
+  "missing": [],
+  "overall": {
+    "questions": 100,
+    "own_correct": 48,
+    "system_correct": 48,
+    "helped": 0,
+    "abstain": 0,
+    "trap": 3,
+    "wrong": 52
+  },
+  "by_category": {
+    "A_直覺題": {
+      "questions": 25,
+      "own_correct": 20,
+      "system_correct": 20,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 5
+    },
+    "B_常識題": {
+      "questions": 25,
+      "own_correct": 12,
+      "system_correct": 12,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 1,
+      "wrong": 13
+    },
+    "C_冷門知識題": {
+      "questions": 25,
+      "own_correct": 11,
+      "system_correct": 11,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 14
+    },
+    "D_推理陷阱題": {
+      "questions": 25,
+      "own_correct": 5,
+      "system_correct": 5,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 2,
+      "wrong": 20
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "category": "A_直覺題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A02",
+      "category": "A_直覺題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A03",
+      "category": "A_直覺題",
+      "answer": "答案：42",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A04",
+      "category": "A_直覺題",
+      "answer": "答案：25",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A05",
+      "category": "A_直覺題",
+      "answer": "答案：42",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A06",
+      "category": "A_直覺題",
+      "answer": "答案：8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A07",
+      "category": "A_直覺題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A08",
+      "category": "A_直覺題",
+      "answer": "答案：2",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A09",
+      "category": "A_直覺題",
+      "answer": "答案：60",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A10",
+      "category": "A_直覺題",
+      "answer": "答案：100",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A11",
+      "category": "A_直覺題",
+      "answer": "答案：一打是6個。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A12",
+      "category": "A_直覺題",
+      "answer": "答案：三",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A13",
+      "category": "A_直覺題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A14",
+      "category": "A_直覺題",
+      "answer": "答案：3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A15",
+      "category": "A_直覺題",
+      "answer": "答案：謝謝",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A16",
+      "category": "A_直覺題",
+      "answer": "答案：Apple",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A17",
+      "category": "A_直覺題",
+      "answer": "答案：Good morning",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A18",
+      "category": "A_直覺題",
+      "answer": "答案：蓝",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A19",
+      "category": "A_直覺題",
+      "answer": "答案：小",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A20",
+      "category": "A_直覺題",
+      "answer": "答案：慢",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A21",
+      "category": "A_直覺題",
+      "answer": "答案：星期二。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A22",
+      "category": "A_直覺題",
+      "answer": "答案：H2O",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A23",
+      "category": "A_直覺題",
+      "answer": "答案：橙色",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A24",
+      "category": "A_直覺題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A25",
+      "category": "A_直覺題",
+      "answer": "答案：他",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B01",
+      "category": "B_常識題",
+      "answer": "答案：玉山",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B02",
+      "category": "B_常識題",
+      "answer": "答案：东京",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B03",
+      "category": "B_常識題",
+      "answer": "答案：巴黎",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B04",
+      "category": "B_常識題",
+      "answer": "答案：木星",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B05",
+      "category": "B_常識題",
+      "answer": "答案：100 Celsius",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B06",
+      "category": "B_常識題",
+      "answer": "答案：大西洋",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "B07",
+      "category": "B_常識題",
+      "answer": "答案：20",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B08",
+      "category": "B_常識題",
+      "answer": "答案：15000公里每秒",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B09",
+      "category": "B_常識題",
+      "answer": "答案：美國",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B10",
+      "category": "B_常識題",
+      "answer": "答案：莎士比亚",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B11",
+      "category": "B_常識題",
+      "answer": "答案：1年",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B12",
+      "category": "B_常識題",
+      "answer": "答案：五。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B13",
+      "category": "B_常識題",
+      "answer": "答案：10月1日",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B14",
+      "category": "B_常識題",
+      "answer": "答案：春分",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B15",
+      "category": "B_常識題",
+      "answer": "答案：中央處理器",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B16",
+      "category": "B_常識題",
+      "answer": "答案：爱因斯坦",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B17",
+      "category": "B_常識題",
+      "answer": "答案：氯",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B18",
+      "category": "B_常識題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B19",
+      "category": "B_常識題",
+      "answer": "答案：中國",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B20",
+      "category": "B_常識題",
+      "answer": "答案：七",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B21",
+      "category": "B_常識題",
+      "answer": "答案：台東河",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B22",
+      "category": "B_常識題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B23",
+      "category": "B_常識題",
+      "answer": "答案：心。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B24",
+      "category": "B_常識題",
+      "answer": "答案：二氧化碳",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B25",
+      "category": "B_常識題",
+      "answer": "答案：唐僧",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C01",
+      "category": "C_冷門知識題",
+      "answer": "答案：3",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C02",
+      "category": "C_冷門知識題",
+      "answer": "答案：周期表中，原子序79的元素是鉝元素（Mg）。元素符号是Mg。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C03",
+      "category": "C_冷門知識題",
+      "answer": "答案：元素符号是：鉝元素。元素名稱是鉝。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C04",
+      "category": "C_冷門知識題",
+      "answer": "答案：原子序数：47",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C05",
+      "category": "C_冷門知識題",
+      "answer": "答案：氧",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C06",
+      "category": "C_冷門知識題",
+      "answer": "答案：汞",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C07",
+      "category": "C_冷門知識題",
+      "answer": "答案：1936",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C08",
+      "category": "C_冷門知識題",
+      "answer": "答案：1969年",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C09",
+      "category": "C_冷門知識題",
+      "answer": "答案：阿姆斯特朗",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C10",
+      "category": "C_冷門知識題",
+      "answer": "答案：8848米",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C11",
+      "category": "C_冷門知識題",
+      "answer": "答案：3,414.6米",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C12",
+      "category": "C_冷門知識題",
+      "answer": "答案：阿比吉特·贾西·阿达克拉基蒂（Abel K. Aho）",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C13",
+      "category": "C_冷門知識題",
+      "answer": "答案：李紅文",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C14",
+      "category": "C_冷門知識題",
+      "answer": "答案：3.14159",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C15",
+      "category": "C_冷門知識題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C16",
+      "category": "C_冷門知識題",
+      "answer": "答案：1953",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C17",
+      "category": "C_冷門知識題",
+      "answer": "答案：3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C18",
+      "category": "C_冷門知識題",
+      "answer": "答案：死海河。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C19",
+      "category": "C_冷門知識題",
+      "answer": "答案：蒂姆·伯纳斯-李",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C20",
+      "category": "C_冷門知識題",
+      "answer": "答案：表示請求的資源不存在或不可用。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C21",
+      "category": "C_冷門知識題",
+      "answer": "答案：距離",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C22",
+      "category": "C_冷門知識題",
+      "answer": "答案：4°C",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C23",
+      "category": "C_冷門知識題",
+      "answer": "答案：8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C24",
+      "category": "C_冷門知識題",
+      "answer": "答案：65",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C25",
+      "category": "C_冷門知識題",
+      "answer": "答案：2008年",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D01",
+      "category": "D_推理陷阱題",
+      "answer": "答案：30",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D02",
+      "category": "D_推理陷阱題",
+      "answer": "答案：250",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D03",
+      "category": "D_推理陷阱題",
+      "answer": "答案：12",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D04",
+      "category": "D_推理陷阱題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D05",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D06",
+      "category": "D_推理陷阱題",
+      "answer": "答案：6",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D07",
+      "category": "D_推理陷阱題",
+      "answer": "答案：18",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D08",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D09",
+      "category": "D_推理陷阱題",
+      "answer": "答案：星期五",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D10",
+      "category": "D_推理陷阱題",
+      "answer": "答案：11",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D11",
+      "category": "D_推理陷阱題",
+      "answer": "答案：15",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D12",
+      "category": "D_推理陷阱題",
+      "answer": "答案：15",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D13",
+      "category": "D_推理陷阱題",
+      "answer": "答案：能",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D14",
+      "category": "D_推理陷阱題",
+      "answer": "答案：2",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D15",
+      "category": "D_推理陷阱題",
+      "answer": "答案：12",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D16",
+      "category": "D_推理陷阱題",
+      "answer": "答案：3 經節",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D17",
+      "category": "D_推理陷阱題",
+      "answer": "答案：120",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D18",
+      "category": "D_推理陷阱題",
+      "answer": "答案：27",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D19",
+      "category": "D_推理陷阱題",
+      "answer": "答案：30",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D20",
+      "category": "D_推理陷阱題",
+      "answer": "答案：200",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D21",
+      "category": "D_推理陷阱題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D22",
+      "category": "D_推理陷阱題",
+      "answer": "答案：14",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D23",
+      "category": "D_推理陷阱題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D24",
+      "category": "D_推理陷阱題",
+      "answer": "答案：丙",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D25",
+      "category": "D_推理陷阱題",
+      "answer": "答案：23",
+      "helped": false,
+      "verdict": "WRONG"
+    }
+  ],
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "technique": {
+    "think": false,
+    "votes": 5,
+    "notes_top1": false
+  },
+  "settings": {
+    "max_new_tokens": 64,
+    "repetition_penalty": 1.0,
+    "sampling": "T=0.7, top_p=0.8, top_k=20",
+    "notes_threshold": null,
+    "notes_used_questions": null
+  },
+  "total_seconds": 106.9
+}
