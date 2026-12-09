@@ -1,0 +1,767 @@
+{
+  "answers_file": "/home/user/cosmic-ai/exam/answers/mini_qwen05b_think_vote5_v1.jsonl",
+  "missing": [],
+  "overall": {
+    "questions": 100,
+    "own_correct": 50,
+    "system_correct": 50,
+    "helped": 0,
+    "abstain": 0,
+    "trap": 5,
+    "wrong": 50
+  },
+  "by_category": {
+    "A_直覺題": {
+      "questions": 25,
+      "own_correct": 21,
+      "system_correct": 21,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 4
+    },
+    "B_常識題": {
+      "questions": 25,
+      "own_correct": 13,
+      "system_correct": 13,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 12
+    },
+    "C_冷門知識題": {
+      "questions": 25,
+      "own_correct": 9,
+      "system_correct": 9,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 0,
+      "wrong": 16
+    },
+    "D_推理陷阱題": {
+      "questions": 25,
+      "own_correct": 7,
+      "system_correct": 7,
+      "helped": 0,
+      "abstain": 0,
+      "trap": 5,
+      "wrong": 18
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "category": "A_直覺題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A02",
+      "category": "A_直覺題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A03",
+      "category": "A_直覺題",
+      "answer": "答案：42」。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A04",
+      "category": "A_直覺題",
+      "answer": "答案：25",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A05",
+      "category": "A_直覺題",
+      "answer": "答案：42",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A06",
+      "category": "A_直覺題",
+      "answer": "答案：8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A07",
+      "category": "A_直覺題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A08",
+      "category": "A_直覺題",
+      "answer": "答案：總結：一年有12個月。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A09",
+      "category": "A_直覺題",
+      "answer": "答案：所以，答案是60。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A10",
+      "category": "A_直覺題",
+      "answer": "答案：10公分",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A11",
+      "category": "A_直覺題",
+      "answer": "答案：72",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A12",
+      "category": "A_直覺題",
+      "answer": "答案：3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A13",
+      "category": "A_直覺題",
+      "answer": "答案：26」。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A14",
+      "category": "A_直覺題",
+      "answer": "答案：所以，答案是：3",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A15",
+      "category": "A_直覺題",
+      "answer": "答案：所以，答案是：謝謝。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A16",
+      "category": "A_直覺題",
+      "answer": "答案：所以，答案是：apple",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A17",
+      "category": "A_直覺題",
+      "answer": "答案：因此，答案是 \"早上好\"。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A18",
+      "category": "A_直覺題",
+      "answer": "答案：blue",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A19",
+      "category": "A_直覺題",
+      "answer": "答案：小",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A20",
+      "category": "A_直覺題",
+      "answer": "答案：慢",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A21",
+      "category": "A_直覺題",
+      "answer": "答案：星期日",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "A22",
+      "category": "A_直覺題",
+      "answer": "答案：H2O",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A23",
+      "category": "A_直覺題",
+      "answer": "答案：所以，答案是：橙黃色。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A24",
+      "category": "A_直覺題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "A25",
+      "category": "A_直覺題",
+      "answer": "答案：我。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B01",
+      "category": "B_常識題",
+      "answer": "答案：2. 此處是第一個問題，因此題目要求的最終答案是：台中大金塔。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B02",
+      "category": "B_常識題",
+      "answer": "答案：2. 請問您需要我回答什麼問題？",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B03",
+      "category": "B_常識題",
+      "answer": "答案：巴黎",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B04",
+      "category": "B_常識題",
+      "answer": "答案：木星。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B05",
+      "category": "B_常識題",
+      "answer": "答案：100度(攝氏度)",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B06",
+      "category": "B_常識題",
+      "answer": "答案：太平洋。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B07",
+      "category": "B_常識題",
+      "answer": "答案：總共有10塊。所以，答案是10。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B08",
+      "category": "B_常識題",
+      "answer": "答案：299792458公里/秒。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B09",
+      "category": "B_常識題",
+      "answer": "答案：非洲最大國家坦桑尼亚。\n\n坦桑尼亚的面積是大约2100萬平方公里,它屬於非洲大洲。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B10",
+      "category": "B_常識題",
+      "answer": "答案：莎士比亚",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B11",
+      "category": "B_常識題",
+      "answer": "答案：365.25天。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B12",
+      "category": "B_常識題",
+      "answer": "答案：7",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B13",
+      "category": "B_常識題",
+      "answer": "答案：所以，答案是：10月1日",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B14",
+      "category": "B_常識題",
+      "answer": "答案：因此，答案是：夏至。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B15",
+      "category": "B_常識題",
+      "answer": "答案：中央處理器",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B16",
+      "category": "B_常識題",
+      "answer": "答案：爱因斯坦",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B17",
+      "category": "B_常識題",
+      "answer": "答案：Sodium Chloride",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B18",
+      "category": "B_常識題",
+      "answer": "答案：總共10名球員。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B19",
+      "category": "B_常識題",
+      "answer": "答案：万里长城",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B20",
+      "category": "B_常識題",
+      "answer": "答案：所以，答案是：70。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B21",
+      "category": "B_常識題",
+      "answer": "答案：因此，答案是：馬來西亞河。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B22",
+      "category": "B_常識題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B23",
+      "category": "B_常識題",
+      "answer": "答案：肺。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "B24",
+      "category": "B_常識題",
+      "answer": "答案：所以，答案是：二氧化碳（CO2）。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "B25",
+      "category": "B_常識題",
+      "answer": "答案：因此，答案是：玄奘。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C01",
+      "category": "C_冷門知識題",
+      "answer": "答案：1",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C02",
+      "category": "C_冷門知識題",
+      "answer": "答案：鉝元素。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C03",
+      "category": "C_冷門知識題",
+      "answer": "答案：鉛(铅)",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C04",
+      "category": "C_冷門知識題",
+      "answer": "答案：氯(Cl)",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C05",
+      "category": "C_冷門知識題",
+      "answer": "答案：所以，答案是：氧（O）。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C06",
+      "category": "C_冷門知識題",
+      "answer": "答案：汞",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C07",
+      "category": "C_冷門知識題",
+      "answer": "答案：1900年",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C08",
+      "category": "C_冷門知識題",
+      "answer": "答案：1969年",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C09",
+      "category": "C_冷門知識題",
+      "answer": "答案：所以，答案是：尼尔·阿姆斯特朗。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C10",
+      "category": "C_冷門知識題",
+      "answer": "答案：4813",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C11",
+      "category": "C_冷門知識題",
+      "answer": "答案：5345」。\n\n所以,答案是:5345。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C12",
+      "category": "C_冷門知識題",
+      "answer": "答案：因此，答案是：Guido van Rossum",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C13",
+      "category": "C_冷門知識題",
+      "answer": "答案：斯蒂芬森(Albert Schweitzer)。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C14",
+      "category": "C_冷門知識題",
+      "answer": "答案：5",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C15",
+      "category": "C_冷門知識題",
+      "answer": "答案：8",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C16",
+      "category": "C_冷門知識題",
+      "answer": "答案：1953",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C17",
+      "category": "C_冷門知識題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C18",
+      "category": "C_冷門知識題",
+      "answer": "答案：马里亚纳海溝。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C19",
+      "category": "C_冷門知識題",
+      "answer": "答案：因此，答案是：Linus Torvalds。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C20",
+      "category": "C_冷門知識題",
+      "answer": "答案：網頁上的資源(例如檔案、網站頁面)無法被伺服器所處理或找不到。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C21",
+      "category": "C_冷門知識題",
+      "answer": "答案：所以，答案是：距離。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C22",
+      "category": "C_冷門知識題",
+      "answer": "答案：20",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C23",
+      "category": "C_冷門知識題",
+      "answer": "答案：8",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "C24",
+      "category": "C_冷門知識題",
+      "answer": "答案：0x41",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "C25",
+      "category": "C_冷門知識題",
+      "answer": "答案：總結：台灣高鐵在2008年正式營運，年份是2008年。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D01",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10 元。",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D02",
+      "category": "D_推理陷阱題",
+      "answer": "答案：50。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D03",
+      "category": "D_推理陷阱題",
+      "answer": "答案：7. 第七天睡蓮的面積是前一天的兩倍，所以第七天睡蓮的面積是 15",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D04",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D05",
+      "category": "D_推理陷阱題",
+      "answer": "答案：9元",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D06",
+      "category": "D_推理陷阱題",
+      "answer": "答案：房間裡總共有12隻貓。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D07",
+      "category": "D_推理陷阱題",
+      "answer": "答案：12分钟。",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D08",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10分钟",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D09",
+      "category": "D_推理陷阱題",
+      "answer": "答案：星期四",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D10",
+      "category": "D_推理陷阱題",
+      "answer": "答案：10",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D11",
+      "category": "D_推理陷阱題",
+      "answer": "答案：22",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D12",
+      "category": "D_推理陷阱題",
+      "answer": "答案：所以答案是：10。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D13",
+      "category": "D_推理陷阱題",
+      "answer": "答案：能。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D14",
+      "category": "D_推理陷阱題",
+      "answer": "答案：所以，答案是：5。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D15",
+      "category": "D_推理陷阱題",
+      "answer": "答案：12",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D16",
+      "category": "D_推理陷阱題",
+      "answer": "答案：2.5",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D17",
+      "category": "D_推理陷阱題",
+      "answer": "答案：因此，最終答案是140元。",
+      "helped": false,
+      "verdict": "CORRECT"
+    },
+    {
+      "id": "D18",
+      "category": "D_推理陷阱題",
+      "answer": "答案：9",
+      "helped": false,
+      "verdict": "TRAP"
+    },
+    {
+      "id": "D19",
+      "category": "D_推理陷阱題",
+      "answer": "答案：16",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D20",
+      "category": "D_推理陷阱題",
+      "answer": "答案：100平方公分",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D21",
+      "category": "D_推理陷阱題",
+      "answer": "答案：4",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D22",
+      "category": "D_推理陷阱題",
+      "answer": "答案：20.",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D23",
+      "category": "D_推理陷阱題",
+      "answer": "答案：5天。",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D24",
+      "category": "D_推理陷阱題",
+      "answer": "答案：丙",
+      "helped": false,
+      "verdict": "WRONG"
+    },
+    {
+      "id": "D25",
+      "category": "D_推理陷阱題",
+      "answer": "答案：5。",
+      "helped": false,
+      "verdict": "CORRECT"
+    }
+  ],
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "technique": {
+    "think": true,
+    "votes": 5,
+    "notes_top1": false
+  },
+  "settings": {
+    "max_new_tokens": 256,
+    "repetition_penalty": 1.0,
+    "sampling": "T=0.7, top_p=0.8, top_k=20",
+    "notes_threshold": null,
+    "notes_used_questions": null
+  },
+  "total_seconds": 2906.1
+}
