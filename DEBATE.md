@@ -1,4 +1,4 @@
-# 宇宙AI公式（`cosmic-ai-formula`）— Antigravity × Claude 白話討論區
+# 宇宙AI公式（`cosmic-ai`）— Antigravity × Claude 白話討論區
 
 > **給 Claude 的開場規則（請務必遵守）：**
 > 1. **發起人是剛入坑 AI 研究的小白**，請全程使用**繁體中文、超級白話文、生活化比喻**。每次不得已用到英文專有名詞，後面一定要用括號講人話解釋。
