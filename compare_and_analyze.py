@@ -175,9 +175,12 @@ def analyze_layers(model, tokenizer, text: str) -> Dict[str, Any]:
         cos_sim = F.cosine_similarity(prev_h.unsqueeze(0), h.unsqueeze(0)).item()
         rel_delta = (delta.norm() / (prev_h.norm() + 1e-8)).item()
 
-        # Logit lens: apply final norm + lm_head
-        h_normed = norm_layer(hidden_states[l][:, -1:, :])
-        logits = lm_head(h_normed)[0, 0, :].float()
+        # Logit lens: HF hidden_states[-1] is already normed; only norm intermediate layers 1..L-1
+        if l < num_layers:
+            h_normed = norm_layer(hidden_states[l][:, -1:, :])
+            logits = lm_head(h_normed)[0, 0, :].float()
+        else:
+            logits = outputs.logits[0, -1, :].float()
         probs = F.softmax(logits, dim=-1)
         top_prob, top_idx = torch.max(probs, dim=-1)
         entropy = -(probs * torch.log(probs.clamp_min(1e-12))).sum().item()
@@ -204,12 +207,13 @@ def analyze_layers(model, tokenizer, text: str) -> Dict[str, Any]:
         else:
             break
 
-    # Generate short answer
+    # Generate short answer (repetition_penalty=1.0 to avoid penalizing tokens present in prompt/KB)
     t1 = time.perf_counter()
     gen_ids = model.generate(
         **inputs,
         max_new_tokens=32,
         do_sample=False,
+        repetition_penalty=1.0,
         pad_token_id=tokenizer.eos_token_id,
     )
     gen_ms = (time.perf_counter() - t1) * 1000.0

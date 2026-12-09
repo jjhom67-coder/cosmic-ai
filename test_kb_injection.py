@@ -51,6 +51,7 @@ def main():
             **inputs,
             max_new_tokens=24,
             do_sample=False,
+            repetition_penalty=1.0,
             pad_token_id=tokenizer.eos_token_id,
         )
         total_ms = (time.perf_counter() - t0) * 1000.0
