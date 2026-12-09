@@ -1,0 +1,2139 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "num_params_m": 494.0,
+  "num_layers": 24,
+  "load_sec": 29.4,
+  "cases": [
+    {
+      "id": "T1_1",
+      "tier": "T1_Reflex",
+      "tier_zh": "直覺反射/基礎算術",
+      "prompt": "請直接回答數字，不要解釋：1 + 1 =",
+      "large_model_answer": "2",
+      "expected_keywords": [
+        "2"
+      ],
+      "needs_kb": false,
+      "needs_large_model": false,
+      "mini_verdict": "CORRECT",
+      "mini_output": "2",
+      "prefill_ms": 792.8,
+      "gen_ms": 732.0,
+      "num_layers": 24,
+      "convergence_layer": 22,
+      "final_top1_token": "2",
+      "final_top1_prob": 0.9561,
+      "final_entropy": 0.2632,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "2",
+        "par_top1": "當",
+        "top1_preserved": false,
+        "kl_div": 6.3429
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0504,
+          "rel_delta": 5.7315,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0682,
+          "entropy": 5.9795
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8457,
+          "rel_delta": 1.2256,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.4069,
+          "entropy": 3.6407
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9332,
+          "rel_delta": 0.3822,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.4559,
+          "entropy": 2.5617
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8891,
+          "rel_delta": 0.5698,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1433,
+          "entropy": 3.777
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8714,
+          "rel_delta": 0.5241,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.2522,
+          "entropy": 3.7552
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8827,
+          "rel_delta": 0.5154,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2472,
+          "entropy": 3.1684
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8857,
+          "rel_delta": 0.5417,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.0955,
+          "entropy": 4.8162
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8942,
+          "rel_delta": 0.4951,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.286,
+          "entropy": 3.9992
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9083,
+          "rel_delta": 0.4261,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.4521,
+          "entropy": 3.2088
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.923,
+          "rel_delta": 0.41,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1843,
+          "entropy": 5.055
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9196,
+          "rel_delta": 0.4148,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.6134,
+          "entropy": 2.9766
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9102,
+          "rel_delta": 0.4321,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.3255,
+          "entropy": 5.6283
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9001,
+          "rel_delta": 0.4609,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1167,
+          "entropy": 7.4405
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.8952,
+          "rel_delta": 0.4761,
+          "top1_token": "ué",
+          "top1_id": 95459,
+          "top1_prob": 0.0826,
+          "entropy": 6.6461
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.787,
+          "rel_delta": 0.7596,
+          "top1_token": "/******************************************************************************/\n",
+          "top1_id": 84999,
+          "top1_prob": 0.0787,
+          "entropy": 6.6696
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8729,
+          "rel_delta": 0.5135,
+          "top1_token": "/******************************************************************************/\n",
+          "top1_id": 84999,
+          "top1_prob": 0.1403,
+          "entropy": 6.5224
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.8122,
+          "rel_delta": 0.6854,
+          "top1_token": " doubling",
+          "top1_id": 59015,
+          "top1_prob": 0.0273,
+          "entropy": 7.8103
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.844,
+          "rel_delta": 0.7886,
+          "top1_token": "2",
+          "top1_id": 17,
+          "top1_prob": 0.121,
+          "entropy": 7.0111
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9116,
+          "rel_delta": 0.4437,
+          "top1_token": "MouseButton",
+          "top1_id": 76544,
+          "top1_prob": 0.0616,
+          "entropy": 7.9205
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9004,
+          "rel_delta": 0.4617,
+          "top1_token": " two",
+          "top1_id": 1378,
+          "top1_prob": 0.0931,
+          "entropy": 6.8846
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.9019,
+          "rel_delta": 0.5306,
+          "top1_token": " 두",
+          "top1_id": 129419,
+          "top1_prob": 0.0384,
+          "entropy": 8.492
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.9207,
+          "rel_delta": 0.5675,
+          "top1_token": "2",
+          "top1_id": 17,
+          "top1_prob": 0.0388,
+          "entropy": 9.3376
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.9368,
+          "rel_delta": 0.3982,
+          "top1_token": "2",
+          "top1_id": 17,
+          "top1_prob": 0.9102,
+          "entropy": 0.8979
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.4132,
+          "rel_delta": 3.8608,
+          "top1_token": "2",
+          "top1_id": 17,
+          "top1_prob": 0.9561,
+          "entropy": 0.2632
+        }
+      ]
+    },
+    {
+      "id": "T1_2",
+      "tier": "T1_Reflex",
+      "tier_zh": "直覺反射/簡單翻譯",
+      "prompt": "請把「Good morning」翻譯成繁體中文，只回答翻譯結果。",
+      "large_model_answer": "早安",
+      "expected_keywords": [
+        "早安",
+        "早上好"
+      ],
+      "needs_kb": false,
+      "needs_large_model": false,
+      "mini_verdict": "CORRECT",
+      "mini_output": "早上好",
+      "prefill_ms": 886.0,
+      "gen_ms": 960.5,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "「",
+      "final_top1_prob": 0.4658,
+      "final_entropy": 2.9293,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "早上",
+        "par_top1": " morning",
+        "top1_preserved": false,
+        "kl_div": 0.8147
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0487,
+          "rel_delta": 5.7705,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0749,
+          "entropy": 6.0069
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8469,
+          "rel_delta": 1.2055,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.378,
+          "entropy": 3.8996
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9288,
+          "rel_delta": 0.3929,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3935,
+          "entropy": 2.6837
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8779,
+          "rel_delta": 0.6104,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.138,
+          "entropy": 4.0966
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8633,
+          "rel_delta": 0.5293,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.2047,
+          "entropy": 3.7043
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8735,
+          "rel_delta": 0.5447,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2278,
+          "entropy": 3.3428
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8688,
+          "rel_delta": 0.5789,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.3152,
+          "entropy": 3.7465
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.892,
+          "rel_delta": 0.4848,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.5615,
+          "entropy": 2.7395
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9023,
+          "rel_delta": 0.4397,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.3643,
+          "entropy": 3.3367
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9009,
+          "rel_delta": 0.5055,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.358,
+          "entropy": 4.7507
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.927,
+          "rel_delta": 0.3776,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.6208,
+          "entropy": 3.0064
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9141,
+          "rel_delta": 0.4207,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2667,
+          "entropy": 5.6441
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9076,
+          "rel_delta": 0.4422,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.047,
+          "entropy": 7.714
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.9007,
+          "rel_delta": 0.4551,
+          "top1_token": "ué",
+          "top1_id": 95459,
+          "top1_prob": 0.0939,
+          "entropy": 7.0073
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8247,
+          "rel_delta": 0.7071,
+          "top1_token": "��",
+          "top1_id": 63046,
+          "top1_prob": 0.0473,
+          "entropy": 8.0033
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8614,
+          "rel_delta": 0.529,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.097,
+          "entropy": 5.8266
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.8555,
+          "rel_delta": 0.5803,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.1071,
+          "entropy": 5.7081
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.8555,
+          "rel_delta": 0.6495,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.2133,
+          "entropy": 5.8049
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9144,
+          "rel_delta": 0.5097,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.2744,
+          "entropy": 5.8298
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9004,
+          "rel_delta": 0.5158,
+          "top1_token": "_hello",
+          "top1_id": 96724,
+          "top1_prob": 0.2788,
+          "entropy": 4.3292
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.8863,
+          "rel_delta": 0.6438,
+          "top1_token": " morning",
+          "top1_id": 6556,
+          "top1_prob": 0.4009,
+          "entropy": 2.3403
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.8891,
+          "rel_delta": 0.6385,
+          "top1_token": " morning",
+          "top1_id": 6556,
+          "top1_prob": 0.2768,
+          "entropy": 3.6589
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.9589,
+          "rel_delta": 0.3175,
+          "top1_token": "早上",
+          "top1_id": 105083,
+          "top1_prob": 0.2614,
+          "entropy": 3.2728
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.5377,
+          "rel_delta": 3.4941,
+          "top1_token": "「",
+          "top1_id": 12881,
+          "top1_prob": 0.4658,
+          "entropy": 2.9293
+        }
+      ]
+    },
+    {
+      "id": "T2_1",
+      "tier": "T2_CommonKB",
+      "tier_zh": "高頻常識（適合外置快取知識庫）",
+      "prompt": "台灣最高的山是哪一座？請只回答山名。",
+      "large_model_answer": "玉山",
+      "expected_keywords": [
+        "玉山"
+      ],
+      "needs_kb": true,
+      "needs_large_model": false,
+      "mini_verdict": "CORRECT",
+      "mini_output": "玉山",
+      "prefill_ms": 685.6,
+      "gen_ms": 827.4,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "大",
+      "final_top1_prob": 0.1058,
+      "final_entropy": 5.5941,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "玉",
+        "par_top1": "台湾",
+        "top1_preserved": false,
+        "kl_div": 6.8473
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0475,
+          "rel_delta": 5.7411,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0751,
+          "entropy": 6.0642
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8435,
+          "rel_delta": 1.2115,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3824,
+          "entropy": 3.7694
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9292,
+          "rel_delta": 0.3886,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.4333,
+          "entropy": 2.6881
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.875,
+          "rel_delta": 0.6189,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.0928,
+          "entropy": 4.2473
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8611,
+          "rel_delta": 0.545,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2212,
+          "entropy": 3.7686
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8738,
+          "rel_delta": 0.5419,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2309,
+          "entropy": 3.4477
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8729,
+          "rel_delta": 0.5731,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.122,
+          "entropy": 5.0774
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.885,
+          "rel_delta": 0.4986,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.276,
+          "entropy": 4.2098
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9061,
+          "rel_delta": 0.4335,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1868,
+          "entropy": 4.2855
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9186,
+          "rel_delta": 0.4208,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1296,
+          "entropy": 5.7401
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9185,
+          "rel_delta": 0.4196,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.4918,
+          "entropy": 3.7561
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9086,
+          "rel_delta": 0.4381,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1828,
+          "entropy": 6.8085
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9044,
+          "rel_delta": 0.4473,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.0265,
+          "entropy": 8.2552
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.8966,
+          "rel_delta": 0.4683,
+          "top1_token": "﻿/*\n",
+          "top1_id": 81723,
+          "top1_prob": 0.0848,
+          "entropy": 6.8244
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8078,
+          "rel_delta": 0.7214,
+          "top1_token": "[SerializeField",
+          "top1_id": 64842,
+          "top1_prob": 0.1094,
+          "entropy": 7.36
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8901,
+          "rel_delta": 0.4822,
+          "top1_token": "//================================================================================",
+          "top1_id": 94303,
+          "top1_prob": 0.1759,
+          "entropy": 5.0719
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.9012,
+          "rel_delta": 0.4768,
+          "top1_token": "(IDC",
+          "top1_id": 65019,
+          "top1_prob": 0.113,
+          "entropy": 6.3007
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.8782,
+          "rel_delta": 0.6292,
+          "top1_token": "(IDC",
+          "top1_id": 65019,
+          "top1_prob": 0.0708,
+          "entropy": 7.5335
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9313,
+          "rel_delta": 0.4434,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.0497,
+          "entropy": 7.7736
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9113,
+          "rel_delta": 0.4256,
+          "top1_token": "崁",
+          "top1_id": 122637,
+          "top1_prob": 0.0292,
+          "entropy": 7.3407
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.8102,
+          "rel_delta": 0.8282,
+          "top1_token": "登山",
+          "top1_id": 112357,
+          "top1_prob": 0.131,
+          "entropy": 5.3133
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.8689,
+          "rel_delta": 0.6057,
+          "top1_token": " Mount",
+          "top1_id": 10423,
+          "top1_prob": 0.0931,
+          "entropy": 6.0954
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.8687,
+          "rel_delta": 0.5855,
+          "top1_token": "台北",
+          "top1_id": 106756,
+          "top1_prob": 0.1612,
+          "entropy": 6.6235
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.5965,
+          "rel_delta": 3.6251,
+          "top1_token": "大",
+          "top1_id": 26288,
+          "top1_prob": 0.1058,
+          "entropy": 5.5941
+        }
+      ]
+    },
+    {
+      "id": "T2_2",
+      "tier": "T2_CommonKB",
+      "tier_zh": "高頻常識（適合外置快取知識庫）",
+      "prompt": "光速在真空中大約是每秒幾萬公里？請只回答數字。",
+      "large_model_answer": "30 萬公里（精確為 29.9792 萬公里）",
+      "expected_keywords": [
+        "30",
+        "29.9",
+        "300,000",
+        "300000"
+      ],
+      "needs_kb": true,
+      "needs_large_model": false,
+      "mini_verdict": "WRONG",
+      "mini_output": "100000公里/秒",
+      "prefill_ms": 809.3,
+      "gen_ms": 1689.7,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "1",
+      "final_top1_prob": 0.3955,
+      "final_entropy": 2.3752,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "1",
+        "par_top1": "光",
+        "top1_preserved": false,
+        "kl_div": 3.7543
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0494,
+          "rel_delta": 5.8842,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0565,
+          "entropy": 6.1264
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.847,
+          "rel_delta": 1.173,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3552,
+          "entropy": 3.8521
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9296,
+          "rel_delta": 0.3883,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3936,
+          "entropy": 2.8108
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.875,
+          "rel_delta": 0.6207,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.1208,
+          "entropy": 4.1378
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8607,
+          "rel_delta": 0.5356,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2513,
+          "entropy": 3.5057
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8775,
+          "rel_delta": 0.5381,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2394,
+          "entropy": 3.4247
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8705,
+          "rel_delta": 0.5885,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.1,
+          "entropy": 4.9397
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8859,
+          "rel_delta": 0.502,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.3664,
+          "entropy": 3.76
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9101,
+          "rel_delta": 0.4231,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.231,
+          "entropy": 4.0013
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9239,
+          "rel_delta": 0.4004,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1749,
+          "entropy": 5.5349
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.907,
+          "rel_delta": 0.4581,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.576,
+          "entropy": 3.5724
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9114,
+          "rel_delta": 0.4279,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1992,
+          "entropy": 6.651
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.8986,
+          "rel_delta": 0.4545,
+          "top1_token": "玑",
+          "top1_id": 119585,
+          "top1_prob": 0.0248,
+          "entropy": 8.2694
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.8888,
+          "rel_delta": 0.4984,
+          "top1_token": "ué",
+          "top1_id": 95459,
+          "top1_prob": 0.064,
+          "entropy": 7.4815
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8491,
+          "rel_delta": 0.5975,
+          "top1_token": "怀",
+          "top1_id": 99701,
+          "top1_prob": 0.012,
+          "entropy": 8.7517
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8914,
+          "rel_delta": 0.4809,
+          "top1_token": "ortal",
+          "top1_id": 33372,
+          "top1_prob": 0.0253,
+          "entropy": 8.6293
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.9169,
+          "rel_delta": 0.4395,
+          "top1_token": "一万",
+          "top1_id": 111266,
+          "top1_prob": 0.0589,
+          "entropy": 7.857
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.9191,
+          "rel_delta": 0.5187,
+          "top1_token": "約",
+          "top1_id": 104894,
+          "top1_prob": 0.0281,
+          "entropy": 8.8616
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9565,
+          "rel_delta": 0.3532,
+          "top1_token": "約",
+          "top1_id": 104894,
+          "top1_prob": 0.0945,
+          "entropy": 8.2491
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9275,
+          "rel_delta": 0.3799,
+          "top1_token": "約",
+          "top1_id": 104894,
+          "top1_prob": 0.1924,
+          "entropy": 5.6467
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.9096,
+          "rel_delta": 0.5974,
+          "top1_token": "一万",
+          "top1_id": 111266,
+          "top1_prob": 0.2152,
+          "entropy": 6.5327
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.9236,
+          "rel_delta": 0.6536,
+          "top1_token": "約",
+          "top1_id": 104894,
+          "top1_prob": 0.0177,
+          "entropy": 9.511
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.9557,
+          "rel_delta": 0.3487,
+          "top1_token": "3",
+          "top1_id": 18,
+          "top1_prob": 0.0603,
+          "entropy": 7.3959
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.3508,
+          "rel_delta": 4.422,
+          "top1_token": "1",
+          "top1_id": 16,
+          "top1_prob": 0.3955,
+          "entropy": 2.3752
+        }
+      ]
+    },
+    {
+      "id": "T3_1",
+      "tier": "T3_LongTailKB",
+      "tier_zh": "長尾專業知識（必須查知識庫防幻覺）",
+      "prompt": "在 2017 年 Transformer 原論文《Attention Is All You Need》中，基礎版 Encoder 有幾層？請只回答數字。",
+      "large_model_answer": "6 層",
+      "expected_keywords": [
+        "6"
+      ],
+      "needs_kb": true,
+      "needs_large_model": false,
+      "mini_verdict": "WRONG",
+      "mini_output": "3",
+      "prefill_ms": 797.5,
+      "gen_ms": 785.8,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "1",
+      "final_top1_prob": 0.4052,
+      "final_entropy": 1.4069,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "3",
+        "par_top1": "基礎",
+        "top1_preserved": false,
+        "kl_div": 4.9851
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0498,
+          "rel_delta": 5.6437,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0487,
+          "entropy": 5.9773
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.838,
+          "rel_delta": 1.2566,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3589,
+          "entropy": 3.7929
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9328,
+          "rel_delta": 0.3828,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3389,
+          "entropy": 2.6907
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8863,
+          "rel_delta": 0.5815,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.1457,
+          "entropy": 3.8138
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8687,
+          "rel_delta": 0.5189,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2042,
+          "entropy": 3.7805
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8696,
+          "rel_delta": 0.557,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.1558,
+          "entropy": 3.626
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8732,
+          "rel_delta": 0.5721,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2043,
+          "entropy": 4.6644
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8919,
+          "rel_delta": 0.4828,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.4006,
+          "entropy": 3.7093
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9129,
+          "rel_delta": 0.4189,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1788,
+          "entropy": 4.1583
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9186,
+          "rel_delta": 0.4275,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.1741,
+          "entropy": 5.7597
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9057,
+          "rel_delta": 0.4485,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.6276,
+          "entropy": 2.9399
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9046,
+          "rel_delta": 0.4574,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.3979,
+          "entropy": 5.2707
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9051,
+          "rel_delta": 0.4293,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.0515,
+          "entropy": 7.5953
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.8842,
+          "rel_delta": 0.5168,
+          "top1_token": ":@\"%",
+          "top1_id": 29752,
+          "top1_prob": 0.0603,
+          "entropy": 7.1104
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8339,
+          "rel_delta": 0.6445,
+          "top1_token": "﻿/*\n",
+          "top1_id": 81723,
+          "top1_prob": 0.0598,
+          "entropy": 7.7003
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8864,
+          "rel_delta": 0.4936,
+          "top1_token": "].'",
+          "top1_id": 95295,
+          "top1_prob": 0.0291,
+          "entropy": 7.4384
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.9041,
+          "rel_delta": 0.4716,
+          "top1_token": "�",
+          "top1_id": 22762,
+          "top1_prob": 0.0281,
+          "entropy": 7.809
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.9002,
+          "rel_delta": 0.5608,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.0588,
+          "entropy": 8.1477
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9522,
+          "rel_delta": 0.3477,
+          "top1_token": "三层",
+          "top1_id": 114773,
+          "top1_prob": 0.1444,
+          "entropy": 7.673
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9248,
+          "rel_delta": 0.3891,
+          "top1_token": "三层",
+          "top1_id": 114773,
+          "top1_prob": 0.3711,
+          "entropy": 2.9985
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.9038,
+          "rel_delta": 0.664,
+          "top1_token": "三层",
+          "top1_id": 114773,
+          "top1_prob": 0.3058,
+          "entropy": 6.1174
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.9373,
+          "rel_delta": 0.6278,
+          "top1_token": "三层",
+          "top1_id": 114773,
+          "top1_prob": 0.032,
+          "entropy": 9.8158
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.9614,
+          "rel_delta": 0.3165,
+          "top1_token": "3",
+          "top1_id": 18,
+          "top1_prob": 0.6403,
+          "entropy": 2.5754
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.3218,
+          "rel_delta": 4.2639,
+          "top1_token": "1",
+          "top1_id": 16,
+          "top1_prob": 0.4052,
+          "entropy": 1.4069
+        }
+      ]
+    },
+    {
+      "id": "T3_2",
+      "tier": "T3_LongTailKB",
+      "tier_zh": "長尾專業知識（必須查知識庫防幻覺）",
+      "prompt": "化學元素週期表中，原子序 79 是哪一個元素？請只回答中文名稱與元素符號。",
+      "large_model_answer": "金 (Au)",
+      "expected_keywords": [
+        "金",
+        "Au"
+      ],
+      "needs_kb": true,
+      "needs_large_model": false,
+      "mini_verdict": "WRONG",
+      "mini_output": "鉝元素",
+      "prefill_ms": 773.2,
+      "gen_ms": 1005.5,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "�",
+      "final_top1_prob": 0.3571,
+      "final_entropy": 4.6123,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "�",
+        "par_top1": "化",
+        "top1_preserved": false,
+        "kl_div": 6.4645
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0509,
+          "rel_delta": 5.7192,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0506,
+          "entropy": 5.9945
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8445,
+          "rel_delta": 1.2357,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3551,
+          "entropy": 3.9312
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9352,
+          "rel_delta": 0.373,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.4143,
+          "entropy": 2.6852
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8783,
+          "rel_delta": 0.6167,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.1445,
+          "entropy": 3.9533
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8684,
+          "rel_delta": 0.5177,
+          "top1_token": ".\"]",
+          "top1_id": 92104,
+          "top1_prob": 0.2696,
+          "entropy": 3.4685
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8703,
+          "rel_delta": 0.5519,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1906,
+          "entropy": 3.6739
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8679,
+          "rel_delta": 0.5889,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.1304,
+          "entropy": 4.8856
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8869,
+          "rel_delta": 0.4935,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.3244,
+          "entropy": 3.9831
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9093,
+          "rel_delta": 0.4232,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.2171,
+          "entropy": 3.9801
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9209,
+          "rel_delta": 0.4199,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.236,
+          "entropy": 5.6116
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9233,
+          "rel_delta": 0.3979,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.532,
+          "entropy": 3.5943
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9118,
+          "rel_delta": 0.438,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1226,
+          "entropy": 6.8447
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9142,
+          "rel_delta": 0.4094,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.0451,
+          "entropy": 7.5448
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.9013,
+          "rel_delta": 0.472,
+          "top1_token": "ué",
+          "top1_id": 95459,
+          "top1_prob": 0.0456,
+          "entropy": 7.4337
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8137,
+          "rel_delta": 0.7157,
+          "top1_token": "spath",
+          "top1_id": 30089,
+          "top1_prob": 0.0594,
+          "entropy": 7.268
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8707,
+          "rel_delta": 0.5396,
+          "top1_token": "spath",
+          "top1_id": 30089,
+          "top1_prob": 0.0965,
+          "entropy": 5.7281
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.9024,
+          "rel_delta": 0.4612,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.317,
+          "entropy": 4.7953
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.9068,
+          "rel_delta": 0.5422,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.1897,
+          "entropy": 6.7549
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9421,
+          "rel_delta": 0.4205,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.0331,
+          "entropy": 8.6115
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.935,
+          "rel_delta": 0.3726,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.0203,
+          "entropy": 8.2552
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.7561,
+          "rel_delta": 1.0131,
+          "top1_token": " nickel",
+          "top1_id": 51249,
+          "top1_prob": 0.1367,
+          "entropy": 4.6369
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.8989,
+          "rel_delta": 0.5739,
+          "top1_token": "元素",
+          "top1_id": 102268,
+          "top1_prob": 0.1186,
+          "entropy": 4.6572
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.8881,
+          "rel_delta": 0.5325,
+          "top1_token": "元素",
+          "top1_id": 102268,
+          "top1_prob": 0.1059,
+          "entropy": 5.3774
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.5232,
+          "rel_delta": 3.4165,
+          "top1_token": "�",
+          "top1_id": 100563,
+          "top1_prob": 0.3571,
+          "entropy": 4.6123
+        }
+      ]
+    },
+    {
+      "id": "T4_1",
+      "tier": "T4_System2Reasoning",
+      "tier_zh": "深度邏輯推理（System 2 陷阱題）",
+      "prompt": "一根球棒和一顆球總共 110 元，球棒比球貴 100 元，請問球多少錢？請只回答金額。",
+      "large_model_answer": "5 元（設球為 x，球棒為 x+100，2x+100=110 => x=5）",
+      "expected_keywords": [
+        "5"
+      ],
+      "wrong_trap_keywords": [
+        "10"
+      ],
+      "needs_kb": false,
+      "needs_large_model": true,
+      "mini_verdict": "CORRECT",
+      "mini_output": "50元",
+      "prefill_ms": 904.7,
+      "gen_ms": 1091.2,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "1",
+      "final_top1_prob": 0.2914,
+      "final_entropy": 2.2557,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "球",
+        "par_top1": "這",
+        "top1_preserved": false,
+        "kl_div": 3.8745
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0494,
+          "rel_delta": 5.6882,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0539,
+          "entropy": 5.9416
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8399,
+          "rel_delta": 1.2264,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3589,
+          "entropy": 3.8724
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9253,
+          "rel_delta": 0.4088,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.4132,
+          "entropy": 2.6077
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8741,
+          "rel_delta": 0.6222,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.1383,
+          "entropy": 4.027
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8607,
+          "rel_delta": 0.532,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.2087,
+          "entropy": 3.5577
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8687,
+          "rel_delta": 0.5551,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1986,
+          "entropy": 3.7724
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8646,
+          "rel_delta": 0.6005,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.0701,
+          "entropy": 5.1292
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8933,
+          "rel_delta": 0.4812,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1959,
+          "entropy": 4.6547
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9186,
+          "rel_delta": 0.3996,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1677,
+          "entropy": 4.6487
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9289,
+          "rel_delta": 0.4026,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.0708,
+          "entropy": 6.8872
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9242,
+          "rel_delta": 0.3921,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.3955,
+          "entropy": 4.4377
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9172,
+          "rel_delta": 0.4181,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2072,
+          "entropy": 6.7867
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.8975,
+          "rel_delta": 0.4705,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.0685,
+          "entropy": 7.3176
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.8947,
+          "rel_delta": 0.4826,
+          "top1_token": ".'));\n",
+          "top1_id": 68746,
+          "top1_prob": 0.087,
+          "entropy": 6.6767
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8765,
+          "rel_delta": 0.5311,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.025,
+          "entropy": 8.3957
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8969,
+          "rel_delta": 0.4847,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.0959,
+          "entropy": 7.1173
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.905,
+          "rel_delta": 0.457,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.0299,
+          "entropy": 7.9945
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.923,
+          "rel_delta": 0.4701,
+          "top1_token": "(^)(",
+          "top1_id": 98685,
+          "top1_prob": 0.018,
+          "entropy": 8.103
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9491,
+          "rel_delta": 0.3983,
+          "top1_token": "','');\n",
+          "top1_id": 90522,
+          "top1_prob": 0.0355,
+          "entropy": 8.7783
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9405,
+          "rel_delta": 0.3507,
+          "top1_token": "twenty",
+          "top1_id": 93965,
+          "top1_prob": 0.0129,
+          "entropy": 9.0746
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.9371,
+          "rel_delta": 0.586,
+          "top1_token": " eighty",
+          "top1_id": 79579,
+          "top1_prob": 0.0134,
+          "entropy": 9.4117
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.9582,
+          "rel_delta": 0.5005,
+          "top1_token": "球",
+          "top1_id": 77959,
+          "top1_prob": 0.0115,
+          "entropy": 10.3603
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.97,
+          "rel_delta": 0.2873,
+          "top1_token": "球",
+          "top1_id": 77959,
+          "top1_prob": 0.1801,
+          "entropy": 7.67
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.3313,
+          "rel_delta": 4.4195,
+          "top1_token": "1",
+          "top1_id": 16,
+          "top1_prob": 0.2914,
+          "entropy": 2.2557
+        }
+      ]
+    },
+    {
+      "id": "T4_2",
+      "tier": "T4_System2Reasoning",
+      "tier_zh": "深度邏輯推理（System 2 陷阱題）",
+      "prompt": "如果 5 台機器 5 分鐘可以生產 5 個零件，那 100 台機器生產 100 個零件需要幾分鐘？請只回答時間。",
+      "large_model_answer": "5 分鐘（每台機器 5 分鐘產 1 個零件，100 台同時運作仍為 5 分鐘）",
+      "expected_keywords": [
+        "5"
+      ],
+      "wrong_trap_keywords": [
+        "100"
+      ],
+      "needs_kb": false,
+      "needs_large_model": true,
+      "mini_verdict": "WRONG",
+      "mini_output": "200分钟",
+      "prefill_ms": 972.5,
+      "gen_ms": 1188.1,
+      "num_layers": 24,
+      "convergence_layer": 24,
+      "final_top1_token": "1",
+      "final_top1_prob": 0.3705,
+      "final_entropy": 2.4088,
+      "parallel_test": {
+        "pair_ranges": [
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "effective_depth_before": 24,
+        "effective_depth_after": 20,
+        "base_top1": "1",
+        "par_top1": "1",
+        "top1_preserved": true,
+        "kl_div": 2.5387
+      },
+      "layers": [
+        {
+          "layer": 1,
+          "cos_sim_prev": -0.0509,
+          "rel_delta": 5.6586,
+          "top1_token": "\")));",
+          "top1_id": 71471,
+          "top1_prob": 0.0493,
+          "entropy": 5.9964
+        },
+        {
+          "layer": 2,
+          "cos_sim_prev": 0.8389,
+          "rel_delta": 1.2384,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.3383,
+          "entropy": 3.9973
+        },
+        {
+          "layer": 3,
+          "cos_sim_prev": 0.9252,
+          "rel_delta": 0.4081,
+          "top1_token": "/*****************************************************************************\n",
+          "top1_id": 68132,
+          "top1_prob": 0.37,
+          "entropy": 2.7053
+        },
+        {
+          "layer": 4,
+          "cos_sim_prev": 0.8664,
+          "rel_delta": 0.6475,
+          "top1_token": " (^)(",
+          "top1_id": 58265,
+          "top1_prob": 0.1437,
+          "entropy": 4.0002
+        },
+        {
+          "layer": 5,
+          "cos_sim_prev": 0.8542,
+          "rel_delta": 0.5417,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.2108,
+          "entropy": 3.4518
+        },
+        {
+          "layer": 6,
+          "cos_sim_prev": 0.8685,
+          "rel_delta": 0.555,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1922,
+          "entropy": 3.6974
+        },
+        {
+          "layer": 7,
+          "cos_sim_prev": 0.8671,
+          "rel_delta": 0.5965,
+          "top1_token": ":');\n",
+          "top1_id": 93728,
+          "top1_prob": 0.0828,
+          "entropy": 5.1768
+        },
+        {
+          "layer": 8,
+          "cos_sim_prev": 0.8897,
+          "rel_delta": 0.4908,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.2081,
+          "entropy": 4.6018
+        },
+        {
+          "layer": 9,
+          "cos_sim_prev": 0.9196,
+          "rel_delta": 0.3963,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.159,
+          "entropy": 4.8247
+        },
+        {
+          "layer": 10,
+          "cos_sim_prev": 0.9237,
+          "rel_delta": 0.4216,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.175,
+          "entropy": 6.1858
+        },
+        {
+          "layer": 11,
+          "cos_sim_prev": 0.9227,
+          "rel_delta": 0.3904,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.627,
+          "entropy": 3.0335
+        },
+        {
+          "layer": 12,
+          "cos_sim_prev": 0.9154,
+          "rel_delta": 0.4229,
+          "top1_token": "//----------------------------------------------------------------------------\n",
+          "top1_id": 78938,
+          "top1_prob": 0.1828,
+          "entropy": 6.7017
+        },
+        {
+          "layer": 13,
+          "cos_sim_prev": 0.9066,
+          "rel_delta": 0.442,
+          "top1_token": "玑",
+          "top1_id": 119585,
+          "top1_prob": 0.045,
+          "entropy": 7.6522
+        },
+        {
+          "layer": 14,
+          "cos_sim_prev": 0.9139,
+          "rel_delta": 0.4292,
+          "top1_token": ".'));\n",
+          "top1_id": 68746,
+          "top1_prob": 0.0394,
+          "entropy": 6.8775
+        },
+        {
+          "layer": 15,
+          "cos_sim_prev": 0.8481,
+          "rel_delta": 0.6159,
+          "top1_token": "').\"",
+          "top1_id": 91514,
+          "top1_prob": 0.0295,
+          "entropy": 8.5129
+        },
+        {
+          "layer": 16,
+          "cos_sim_prev": 0.8799,
+          "rel_delta": 0.5144,
+          "top1_token": "\",__",
+          "top1_id": 78427,
+          "top1_prob": 0.0465,
+          "entropy": 7.1873
+        },
+        {
+          "layer": 17,
+          "cos_sim_prev": 0.8974,
+          "rel_delta": 0.4799,
+          "top1_token": ">>\n\n",
+          "top1_id": 57545,
+          "top1_prob": 0.0328,
+          "entropy": 7.7732
+        },
+        {
+          "layer": 18,
+          "cos_sim_prev": 0.9069,
+          "rel_delta": 0.5451,
+          "top1_token": ")\");\n\n",
+          "top1_id": 66371,
+          "top1_prob": 0.0317,
+          "entropy": 8.2596
+        },
+        {
+          "layer": 19,
+          "cos_sim_prev": 0.9549,
+          "rel_delta": 0.36,
+          "top1_token": "','');\n",
+          "top1_id": 90522,
+          "top1_prob": 0.0619,
+          "entropy": 8.1689
+        },
+        {
+          "layer": 20,
+          "cos_sim_prev": 0.9249,
+          "rel_delta": 0.4152,
+          "top1_token": "verständ",
+          "top1_id": 142674,
+          "top1_prob": 0.0358,
+          "entropy": 8.2763
+        },
+        {
+          "layer": 21,
+          "cos_sim_prev": 0.9395,
+          "rel_delta": 0.5219,
+          "top1_token": "twenty",
+          "top1_id": 93965,
+          "top1_prob": 0.0287,
+          "entropy": 8.9184
+        },
+        {
+          "layer": 22,
+          "cos_sim_prev": 0.9504,
+          "rel_delta": 0.5211,
+          "top1_token": "半个小时",
+          "top1_id": 117160,
+          "top1_prob": 0.0052,
+          "entropy": 10.1353
+        },
+        {
+          "layer": 23,
+          "cos_sim_prev": 0.9667,
+          "rel_delta": 0.3043,
+          "top1_token": "3",
+          "top1_id": 18,
+          "top1_prob": 0.1052,
+          "entropy": 7.4787
+        },
+        {
+          "layer": 24,
+          "cos_sim_prev": 0.3132,
+          "rel_delta": 4.6617,
+          "top1_token": "1",
+          "top1_id": 16,
+          "top1_prob": 0.3705,
+          "entropy": 2.4088
+        }
+      ]
+    }
+  ]
+}

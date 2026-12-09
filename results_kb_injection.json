@@ -1,0 +1,46 @@
+[
+  {
+    "id": "T2_1",
+    "before_output": "玉山",
+    "before_verdict": "CORRECT",
+    "before_entropy": 5.5941,
+    "after_output": "玉山",
+    "after_verdict": "CORRECT",
+    "after_entropy": 0.0295,
+    "after_top1_prob": 0.9977,
+    "total_ms": 1964.0
+  },
+  {
+    "id": "T2_2",
+    "before_output": "100000公里/秒",
+    "before_verdict": "WRONG",
+    "before_entropy": 2.3752,
+    "after_output": "30",
+    "after_verdict": "CORRECT",
+    "after_entropy": 0.0501,
+    "after_top1_prob": 0.9944,
+    "total_ms": 2643.2
+  },
+  {
+    "id": "T3_1",
+    "before_output": "3",
+    "before_verdict": "WRONG",
+    "before_entropy": 1.4069,
+    "after_output": "4",
+    "after_verdict": "WRONG",
+    "after_entropy": 0.987,
+    "after_top1_prob": 0.7161,
+    "total_ms": 2726.0
+  },
+  {
+    "id": "T3_2",
+    "before_output": "鉝元素",
+    "before_verdict": "WRONG",
+    "before_entropy": 4.6123,
+    "after_output": "金",
+    "after_verdict": "CORRECT",
+    "after_entropy": 1.1008,
+    "after_top1_prob": 0.8524,
+    "total_ms": 3098.9
+  }
+]
