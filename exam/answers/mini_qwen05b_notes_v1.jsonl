@@ -1,0 +1,100 @@
+{"id": "A01", "answer": "7", "ms": 1095, "kb_used": false, "top_score": 0.1469, "note_ids": []}
+{"id": "A02", "answer": "4", "ms": 2200, "kb_used": true, "top_score": 0.2256, "note_ids": ["N044", "N022", "N023"]}
+{"id": "A03", "answer": "42", "ms": 2289, "kb_used": true, "top_score": 0.2235, "note_ids": ["N021", "N033", "N044"]}
+{"id": "A04", "answer": "25", "ms": 1070, "kb_used": false, "top_score": 0.1388, "note_ids": []}
+{"id": "A05", "answer": "32", "ms": 1559, "kb_used": true, "top_score": 0.2788, "note_ids": ["N049"]}
+{"id": "A06", "answer": "8", "ms": 911, "kb_used": false, "top_score": 0.1439, "note_ids": []}
+{"id": "A07", "answer": "365", "ms": 2173, "kb_used": true, "top_score": 0.2227, "note_ids": ["N019", "N048", "N020"]}
+{"id": "A08", "answer": "3", "ms": 876, "kb_used": false, "top_score": 0.0591, "note_ids": []}
+{"id": "A09", "answer": "60", "ms": 959, "kb_used": false, "top_score": 0.0279, "note_ids": []}
+{"id": "A10", "answer": "100", "ms": 1108, "kb_used": false, "top_score": 0.1627, "note_ids": []}
+{"id": "A11", "answer": "一打是6個。", "ms": 1462, "kb_used": false, "top_score": 0.0301, "note_ids": []}
+{"id": "A12", "answer": "3", "ms": 850, "kb_used": false, "top_score": 0.0268, "note_ids": []}
+{"id": "A13", "answer": "4", "ms": 2195, "kb_used": true, "top_score": 0.4088, "note_ids": ["N082", "N064", "N072"]}
+{"id": "A14", "answer": "3", "ms": 929, "kb_used": false, "top_score": 0.0465, "note_ids": []}
+{"id": "A15", "answer": "「Thank you」在繁體中文中的翻譯是「謝謝」。", "ms": 3275, "kb_used": false, "top_score": 0.1224, "note_ids": []}
+{"id": "A16", "answer": "Apple", "ms": 973, "kb_used": false, "top_score": 0.0489, "note_ids": []}
+{"id": "A17", "answer": "\"早安\"翻譯成英文是 \"Good morning\"。", "ms": 2785, "kb_used": false, "top_score": 0.0243, "note_ids": []}
+{"id": "A18", "answer": "蓝", "ms": 952, "kb_used": false, "top_score": 0.0402, "note_ids": []}
+{"id": "A19", "answer": "「小」", "ms": 1126, "kb_used": false, "top_score": 0.0285, "note_ids": []}
+{"id": "A20", "answer": "慢", "ms": 988, "kb_used": false, "top_score": 0.0249, "note_ids": []}
+{"id": "A21", "answer": "星期二", "ms": 1124, "kb_used": false, "top_score": 0.1622, "note_ids": []}
+{"id": "A22", "answer": "NaCl", "ms": 2038, "kb_used": true, "top_score": 0.2806, "note_ids": ["N009", "N030", "N053"]}
+{"id": "A23", "answer": "橙色", "ms": 1020, "kb_used": false, "top_score": 0.0592, "note_ids": []}
+{"id": "A24", "answer": "5", "ms": 1968, "kb_used": true, "top_score": 0.2026, "note_ids": ["N067", "N082", "N026"]}
+{"id": "A25", "answer": "他", "ms": 2052, "kb_used": true, "top_score": 0.2488, "note_ids": ["N058", "N072", "N071"]}
+{"id": "B01", "answer": "玉山", "ms": 2030, "kb_used": true, "top_score": 0.2814, "note_ids": ["N001", "N037", "N003"]}
+{"id": "B02", "answer": "东京", "ms": 837, "kb_used": false, "top_score": 0.1291, "note_ids": []}
+{"id": "B03", "answer": "巴黎", "ms": 2734, "kb_used": true, "top_score": 0.295, "note_ids": ["N056", "N018", "N005"]}
+{"id": "B04", "answer": "木星", "ms": 4869, "kb_used": true, "top_score": 0.4168, "note_ids": ["N006", "N007", "N040"]}
+{"id": "B05", "answer": "8", "ms": 4925, "kb_used": true, "top_score": 0.3502, "note_ids": ["N009", "N008", "N080"]}
+{"id": "B06", "answer": "太平洋", "ms": 2486, "kb_used": false, "top_score": 0.1554, "note_ids": []}
+{"id": "B07", "answer": "10", "ms": 1898, "kb_used": false, "top_score": 0.0417, "note_ids": []}
+{"id": "B08", "answer": "30", "ms": 2628, "kb_used": true, "top_score": 0.3811, "note_ids": ["N014", "N079", "N013"]}
+{"id": "B09", "answer": "俄羅斯", "ms": 2279, "kb_used": true, "top_score": 0.1851, "note_ids": ["N040", "N080", "N015"]}
+{"id": "B10", "answer": "威廉·莎士比亞", "ms": 2990, "kb_used": true, "top_score": 0.302, "note_ids": ["N018", "N073", "N017"]}
+{"id": "B11", "answer": "365.25", "ms": 2729, "kb_used": true, "top_score": 0.2785, "note_ids": ["N019", "N020", "N025"]}
+{"id": "B12", "answer": "5", "ms": 911, "kb_used": false, "top_score": 0.155, "note_ids": []}
+{"id": "B13", "answer": "10月25日", "ms": 2508, "kb_used": true, "top_score": 0.3983, "note_ids": ["N022", "N005", "N023"]}
+{"id": "B14", "answer": "夏至", "ms": 2002, "kb_used": true, "top_score": 0.3764, "note_ids": ["N036", "N025", "N024"]}
+{"id": "B15", "answer": "中央處理器", "ms": 2217, "kb_used": true, "top_score": 0.2603, "note_ids": ["N081", "N026", "N013"]}
+{"id": "B16", "answer": "愛因斯坦", "ms": 2047, "kb_used": true, "top_score": 0.2554, "note_ids": ["N064", "N029", "N028"]}
+{"id": "B17", "answer": "氯化鈉", "ms": 2294, "kb_used": true, "top_score": 0.3756, "note_ids": ["N031", "N048", "N030"]}
+{"id": "B18", "answer": "5", "ms": 2044, "kb_used": true, "top_score": 0.3682, "note_ids": ["N033", "N059", "N032"]}
+{"id": "B19", "answer": "中國", "ms": 1868, "kb_used": true, "top_score": 0.2693, "note_ids": ["N001", "N061", "N034"]}
+{"id": "B20", "answer": "2", "ms": 1946, "kb_used": true, "top_score": 0.6063, "note_ids": ["N020", "N035", "N019"]}
+{"id": "B21", "answer": "濁水溪", "ms": 2373, "kb_used": true, "top_score": 0.3811, "note_ids": ["N083", "N036", "N037"]}
+{"id": "B22", "answer": "4", "ms": 867, "kb_used": false, "top_score": 0.1799, "note_ids": []}
+{"id": "B23", "answer": "肝臟", "ms": 1901, "kb_used": true, "top_score": 0.2943, "note_ids": ["N040", "N039", "N080"]}
+{"id": "B24", "answer": "二氧化碳", "ms": 1663, "kb_used": true, "top_score": 0.4551, "note_ids": ["N041", "N042", "N070"]}
+{"id": "B25", "answer": "唐三藏", "ms": 2153, "kb_used": true, "top_score": 0.4011, "note_ids": ["N004", "N043", "N027"]}
+{"id": "C01", "answer": "3", "ms": 2018, "kb_used": true, "top_score": 0.6306, "note_ids": ["N045", "N044", "N065"]}
+{"id": "C02", "answer": "元素「金」（Au）在週期表中位列原子序 79，其拉丁文縮寫元素符號為 Au。", "ms": 5520, "kb_used": true, "top_score": 0.3544, "note_ids": ["N047", "N046", "N048"]}
+{"id": "C03", "answer": "元素「鐵」。元素符號為 Fe。", "ms": 3199, "kb_used": true, "top_score": 0.4316, "note_ids": ["N052", "N048", "N047"]}
+{"id": "C04", "answer": "元素「鐵」（Fe）在週期表中位列原子序 26，化學符號為 Fe。", "ms": 5287, "kb_used": true, "top_score": 0.3544, "note_ids": ["N047", "N050", "N048"]}
+{"id": "C05", "answer": "钨", "ms": 1973, "kb_used": true, "top_score": 0.5033, "note_ids": ["N054", "N047", "N052"]}
+{"id": "C06", "answer": "汞", "ms": 1938, "kb_used": true, "top_score": 0.5106, "note_ids": ["N054", "N053", "N047"]}
+{"id": "C07", "answer": "1900", "ms": 2278, "kb_used": true, "top_score": 0.3581, "note_ids": ["N065", "N055", "N056"]}
+{"id": "C08", "answer": "1862", "ms": 2427, "kb_used": true, "top_score": 0.3602, "note_ids": ["N020", "N057", "N055"]}
+{"id": "C09", "answer": "尼爾·阿姆斯壯", "ms": 2891, "kb_used": true, "top_score": 0.2032, "note_ids": ["N059", "N058", "N057"]}
+{"id": "C10", "answer": "8,848.86", "ms": 2864, "kb_used": true, "top_score": 0.4775, "note_ids": ["N074", "N060", "N003"]}
+{"id": "C11", "answer": "3,952", "ms": 2295, "kb_used": true, "top_score": 0.333, "note_ids": ["N002", "N001", "N074"]}
+{"id": "C12", "answer": "詹姆斯·高斯林", "ms": 2464, "kb_used": true, "top_score": 0.419, "note_ids": ["N063", "N062", "N073"]}
+{"id": "C13", "answer": "查爾斯·達爾文", "ms": 2656, "kb_used": true, "top_score": 0.294, "note_ids": ["N073", "N018", "N064"]}
+{"id": "C14", "answer": "9", "ms": 2224, "kb_used": true, "top_score": 0.4545, "note_ids": ["N067", "N082", "N066"]}
+{"id": "C15", "answer": "46", "ms": 1889, "kb_used": true, "top_score": 0.4266, "note_ids": ["N042", "N068", "N070"]}
+{"id": "C16", "answer": "1953", "ms": 2379, "kb_used": true, "top_score": 0.4398, "note_ids": ["N069", "N044", "N083"]}
+{"id": "C17", "answer": "3", "ms": 2100, "kb_used": true, "top_score": 0.5683, "note_ids": ["N071", "N082", "N072"]}
+{"id": "C18", "answer": "波多黎各海溝", "ms": 2625, "kb_used": true, "top_score": 0.4837, "note_ids": ["N061", "N073", "N074"]}
+{"id": "C19", "answer": "林納斯·托瓦茲", "ms": 2930, "kb_used": true, "top_score": 0.4648, "note_ids": ["N075", "N064", "N063"]}
+{"id": "C20", "answer": "網頁出現 HTTP 狀態碼 404，代表找不到網頁／資源不存在（Not Found）。", "ms": 4661, "kb_used": true, "top_score": 0.4781, "note_ids": ["N078", "N054", "N077"]}
+{"id": "C21", "answer": "距離", "ms": 1967, "kb_used": true, "top_score": 0.3215, "note_ids": ["N079", "N081", "N024"]}
+{"id": "C22", "answer": "4", "ms": 1934, "kb_used": true, "top_score": 0.3778, "note_ids": ["N008", "N014", "N080"]}
+{"id": "C23", "answer": "8", "ms": 2293, "kb_used": true, "top_score": 0.558, "note_ids": ["N081", "N072", "N066"]}
+{"id": "C24", "answer": "65", "ms": 2363, "kb_used": true, "top_score": 0.5497, "note_ids": ["N081", "N072", "N082"]}
+{"id": "C25", "answer": "2007", "ms": 2439, "kb_used": true, "top_score": 0.4958, "note_ids": ["N084", "N055", "N083"]}
+{"id": "D01", "answer": "100元", "ms": 1443, "kb_used": false, "top_score": 0.1143, "note_ids": []}
+{"id": "D02", "answer": "100分钟", "ms": 1578, "kb_used": false, "top_score": 0.1594, "note_ids": []}
+{"id": "D03", "answer": "12", "ms": 1165, "kb_used": false, "top_score": 0.1004, "note_ids": []}
+{"id": "D04", "answer": "5", "ms": 2349, "kb_used": true, "top_score": 0.2301, "note_ids": ["N066", "N072", "N035"]}
+{"id": "D05", "answer": "15", "ms": 1137, "kb_used": false, "top_score": 0.1721, "note_ids": []}
+{"id": "D06", "answer": "12", "ms": 1219, "kb_used": false, "top_score": 0.166, "note_ids": []}
+{"id": "D07", "answer": "30", "ms": 2398, "kb_used": true, "top_score": 0.1836, "note_ids": ["N044", "N033", "N066"]}
+{"id": "D08", "answer": "10", "ms": 2425, "kb_used": true, "top_score": 0.2013, "note_ids": ["N066", "N045", "N072"]}
+{"id": "D09", "answer": "星期五", "ms": 1050, "kb_used": false, "top_score": 0.1181, "note_ids": []}
+{"id": "D10", "answer": "10", "ms": 1168, "kb_used": false, "top_score": 0.1089, "note_ids": []}
+{"id": "D11", "answer": "小華現在 23 歲。", "ms": 1970, "kb_used": false, "top_score": 0.1169, "note_ids": []}
+{"id": "D12", "answer": "2.71828", "ms": 2927, "kb_used": true, "top_score": 0.192, "note_ids": ["N067", "N066", "N072"]}
+{"id": "D13", "answer": "能", "ms": 1020, "kb_used": false, "top_score": 0.0239, "note_ids": []}
+{"id": "D14", "answer": "2", "ms": 1049, "kb_used": false, "top_score": 0.1163, "note_ids": []}
+{"id": "D15", "answer": "12", "ms": 1149, "kb_used": false, "top_score": 0.1109, "note_ids": []}
+{"id": "D16", "answer": "3", "ms": 2219, "kb_used": true, "top_score": 0.1858, "note_ids": ["N013", "N037", "N036"]}
+{"id": "D17", "answer": "160", "ms": 1233, "kb_used": false, "top_score": 0.1151, "note_ids": []}
+{"id": "D18", "answer": "27", "ms": 1165, "kb_used": false, "top_score": 0.1711, "note_ids": []}
+{"id": "D19", "answer": "30", "ms": 1094, "kb_used": false, "top_score": 0.0995, "note_ids": []}
+{"id": "D20", "answer": "100", "ms": 2179, "kb_used": true, "top_score": 0.2499, "note_ids": ["N015", "N014", "N016"]}
+{"id": "D21", "answer": "4", "ms": 972, "kb_used": false, "top_score": 0.133, "note_ids": []}
+{"id": "D22", "answer": "10", "ms": 1068, "kb_used": false, "top_score": 0.118, "note_ids": []}
+{"id": "D23", "answer": "2", "ms": 1182, "kb_used": false, "top_score": 0.1743, "note_ids": []}
+{"id": "D24", "answer": "丙", "ms": 952, "kb_used": false, "top_score": 0.0276, "note_ids": []}
+{"id": "D25", "answer": "13", "ms": 1079, "kb_used": false, "top_score": 0.1197, "note_ids": []}
