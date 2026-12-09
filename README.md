@@ -1,23 +1,34 @@
-# Brain-Inspired AI Layer Decomposition & Vertical Integration Lab
+# 宇宙AI公式（`cosmic-ai-formula`）
 
-本實驗室驗證如何透過比對「高階大模型（System 2 / 前額葉皮質）」與「迷你開源模型（System 1 / 低階皮質）」在 4 種認知難度上的逐層內部表徵，設計**垂直整合（Vertical Integration）**與**水平平行化（Horizontal Layer Parallelism）**架構。
+### 1. 終極目標：我們想造什麼？
+打造一個**像人腦一樣運作、又快又省電的 AI**：
+- **不用死背全宇宙**：平常大腦保持輕巧，需要查資料時再去翻「外部知識庫」。
+- **不要全部排隊慢慢算**：把現在 AI 一層接一層的長流水線，改造成能**分級處理（垂直整合）**與**同時分工（水平平行）**的架構。
 
-## 檔案說明
+### 2. 核心痛點：現在的 AI 哪裡笨重？
+- 不管問 `1+1=?` 還是寫複雜程式，現在的 AI 都要啟動整個龐大腦袋，從第 1 關排到最後 1 關。
+- 把所有事實知識跟邏輯能力全部混在一起背，導致模型越來越大、普通電腦跑不動。
 
-- `compare_and_analyze.py`：在 4 類共 8 題診斷題組上，對迷你開源模型（預設 `Qwen/Qwen2.5-0.5B-Instruct`，24 層 / 494M 參數）執行：
-  1. 輸出結果與大模型參考答案比對
-  2. 逐層 Logit Lens（每層 Top-1 預測、機率、Shannon Entropy）
-  3. 相鄰層餘弦相似度與相對變化量 $\|\Delta h_l\|_2 / \|h_{l-1}\|_2$
-  4. 中間連續層成對平行化（Serial vs. Parallel）的 KL 散度與 Top-1 保留率測試
-- `summarize_results.py`：彙整逐層指標與收斂深度。
-- `vertical_router_prototype.py`：三層垂直路由原型（Tier 0 早退 / Tier 1 外掛知識庫 / Tier 2 升級大模型）。
-- `test_kb_injection.py`：實測當迷你模型觸發 Tier 1 外部知識庫讀取並注入上下文後，準確率與熵值的變化。
+### 3. 兩大改造方向
+- **方向一：垂直整合（像公司分級處理公文）**
+  - **第 0 級（菜鳥秒回）**：超簡單題，小模型很有把握就直接回。
+  - **第 1 級（菜鳥翻手冊）**：常識/專業題，小模型去查外部知識庫再回答。
+  - **第 2 級（大主管出馬）**：複雜推理題，或菜鳥翻完書還是心虛的題目，交給聰明大模型。
+  - **第 3 級（寫進手冊）**：大主管解決過的高頻難題，整理回知識庫，讓菜鳥下次就會。
+- **方向二：水平平行（拆開流水線）**
+  - 把 AI 中間長得很像的關卡拆成左右同時算，研究在什麼硬體條件下能真正縮短等待時間。
 
-## 執行方式
+### 4. Antigravity × Claude 核心辯論焦點（5 個大問號）
+詳見 [`DEBATE.md`](./DEBATE.md)：
+1. **速度真相**：在家用單機上把層改平行，會不會因為「記憶體搬貨太慢」反而沒變快？
+2. **閱讀門檻**：模型縮到太小，會不會「翻到書也看不懂」？
+3. **防騙機制**：小模型「超有自信地胡說八道」時，守門員怎麼抓得出來？
+4. **硬體脾氣**：一直跳層、查庫、轉彎，會不會反而讓現代電腦消化不良、越改越慢？
+5. **小白戰場**：在沒有大廠百萬美元顯卡的情況下，先攻哪一塊最容易做出真成果？
 
-```bash
-.venv/bin/python compare_and_analyze.py --model Qwen/Qwen2.5-0.5B-Instruct
-.venv/bin/python summarize_results.py results_qwen05b.json
-.venv/bin/python vertical_router_prototype.py
-.venv/bin/python test_kb_injection.py
-```
+### 5. 實驗室檔案
+- `DEBATE.md`：Antigravity 與 Claude 的白話紅隊討論區
+- `compare_and_analyze.py`：迷你開源模型（`Qwen2.5-0.5B`）逐層體檢與大模型比對腳本
+- `test_kb_injection.py`：實測「外掛知識庫注入」前後的答對率與把握度變化
+- `vertical_router_prototype.py`：分級垂直路由原型
+- `results_qwen05b.json` / `results_kb_injection.json`：第一輪實測原始數據
