@@ -1,0 +1,119 @@
+{
+  "task": "Kepler's Third Law (train: 4 inner planets, unseen test: 6 outer solar system bodies)",
+  "train_bodies": [
+    "水星 Mercury",
+    "金星 Venus",
+    "地球 Earth",
+    "火星 Mars"
+  ],
+  "unseen_bodies": [
+    {
+      "name": "穀神星 Ceres",
+      "a_AU": 2.7675,
+      "true_T_yr": 4.604
+    },
+    {
+      "name": "木星 Jupiter",
+      "a_AU": 5.2044,
+      "true_T_yr": 11.8626
+    },
+    {
+      "name": "土星 Saturn",
+      "a_AU": 9.5826,
+      "true_T_yr": 29.4475
+    },
+    {
+      "name": "天王星 Uranus",
+      "a_AU": 19.2184,
+      "true_T_yr": 84.0168
+    },
+    {
+      "name": "海王星 Neptune",
+      "a_AU": 30.1104,
+      "true_T_yr": 164.7913
+    },
+    {
+      "name": "冥王星 Pluto",
+      "a_AU": 39.482,
+      "true_T_yr": 247.94
+    }
+  ],
+  "clean": {
+    "noise_pct": 0.0,
+    "train_T_used": [
+      0.2408,
+      0.6152,
+      1.0,
+      1.8808
+    ],
+    "mlp": {
+      "params": 4353,
+      "seconds": 9.087,
+      "train_mape_pct": 0.0,
+      "unseen_mape_pct": 83.4201,
+      "unseen_preds": [
+        2.7373,
+        2.8692,
+        2.8387,
+        2.8158,
+        2.8179,
+        2.8197
+      ]
+    },
+    "symbolic": {
+      "candidates_searched": 146,
+      "seconds": 0.018,
+      "formula": "(a * sqrt(a))",
+      "formula_length": 4,
+      "train_mape_pct": 0.0071,
+      "unseen_mape_pct": 0.2369,
+      "unseen_preds": [
+        4.604,
+        11.8729,
+        29.6637,
+        84.2512,
+        165.2246,
+        248.084
+      ]
+    }
+  },
+  "noisy_1pct": {
+    "noise_pct": 1.0,
+    "train_T_used": [
+      0.2415,
+      0.6088,
+      1.0075,
+      1.8985
+    ],
+    "mlp": {
+      "params": 4353,
+      "seconds": 5.0,
+      "train_mape_pct": 0.0,
+      "unseen_mape_pct": 83.8194,
+      "unseen_preds": [
+        2.6797,
+        2.791,
+        2.7521,
+        2.7282,
+        2.7308,
+        2.7327
+      ]
+    },
+    "symbolic": {
+      "candidates_searched": 146,
+      "seconds": 0.02,
+      "formula": "(a * sqrt(a))",
+      "formula_length": 4,
+      "train_mape_pct": 0.7507,
+      "unseen_mape_pct": 0.2369,
+      "unseen_preds": [
+        4.604,
+        11.8729,
+        29.6637,
+        84.2512,
+        165.2246,
+        248.084
+      ]
+    }
+  }
+}
