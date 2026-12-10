@@ -25,6 +25,8 @@ KEYS = json.loads((HERE.parent / "answer_key_everyday.json").read_text(encoding=
 CALC = set(json.loads((HERE.parent / "labels_qwen05b.json").read_text(encoding="utf-8"))["calc_questions"])
 MODELS = [("qwen25_05b", "Qwen2.5-0.5B（現在用的）", HERE / "results" / "eval_qwen25_05b.json", HERE.parent / "review_qwen05b.json", "direct/",
            HERE / "review_qwen25_05b_heldout.json"),
+          ("qwen35_08b", "Qwen3.5-0.8B（最新一代）", HERE / "results" / "eval_qwen35_08b.json", HERE / "review_qwen35_08b.json", "",
+           HERE / "review_qwen35_08b.json"),
           ("gemma4_e2b_q4", "Gemma 4 E2B（4 位元）", HERE / "results" / "eval_gemma4_e2b_q4.json", HERE / "review_gemma4_e2b_q4.json", "",
            HERE / "review_gemma4_e2b_q4.json")]
 

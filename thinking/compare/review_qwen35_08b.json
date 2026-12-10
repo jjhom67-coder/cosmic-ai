@@ -1,0 +1,119 @@
+{
+ "reviewer": "Claude",
+ "verdicts": {
+  "shop1": {
+   "verdict": "lucky",
+   "note": "先說只要付 5 瓶（225 元），又改口說付 4 瓶，最後 180 元；理由前後矛盾"
+  },
+  "shop2": {
+   "verdict": "near",
+   "note": "算了每公斤單價，接著用幾種購買量情境亂比較，互相矛盾，截斷前沒有結論"
+  },
+  "shop3": {
+   "verdict": "lucky",
+   "note": "第一句說「是的，你有錢」，接著算出 540 > 500、錢不夠"
+  },
+  "time1": {
+   "verdict": "wrong",
+   "note": "9 點加 60 分鐘，說 15 點起床"
+  },
+  "time2": {
+   "verdict": "correct",
+   "note": "先洗衣服，再買菜，最後接小孩（理由是洗衣服最耗時）"
+  },
+  "time3": {
+   "verdict": "near",
+   "note": "N2：算出 2 小時 15 分，但 7:50 + 2:15 寫成 9 點 65 分，沒有進位"
+  },
+  "cook1": {
+   "verdict": "correct",
+   "note": "300 × (6 ÷ 4) = 450 克（後面多一句把麵粉分給 6 個人吃的怪建議）"
+  },
+  "cook2": {
+   "verdict": "correct",
+   "note": "3 × 1.2 = 3.6 杯；自動判分誤抓了第一個數字"
+  },
+  "cook3": {
+   "verdict": "correct",
+   "note": "番茄炒蛋一類的菜"
+  },
+  "move1": {
+   "verdict": "correct",
+   "note": "5 + 3 = 8 分鐘 < 15 分鐘，騎車快（前面多了一段「題目矛盾」的胡說）"
+  },
+  "move2": {
+   "verdict": "correct",
+   "note": "2 小時 + 20 分鐘 = 2 小時 20 分鐘"
+  },
+  "move3": {
+   "verdict": "wrong",
+   "note": "說下大雨騎機車比較好，理由是機車能「切換到雨傘模式」"
+  },
+  "health1": {
+   "verdict": "correct",
+   "note": "2000 ÷ 250 = 8 杯；自動判分誤抓了 2000"
+  },
+  "health2": {
+   "verdict": "wrong",
+   "note": "說 12 點睡到 6 點是 10 小時，睡眠非常充足"
+  },
+  "health3": {
+   "verdict": "wrong",
+   "note": "說感冒時運動「絕對不是禁忌，反而能幫助快速恢復」"
+  },
+  "home1": {
+   "verdict": "near",
+   "note": "N2：算出 2.5 次，卻說洗 2 次就夠"
+  },
+  "home2": {
+   "verdict": "wrong",
+   "note": "把面積算成 10 × 10 × 4 = 400，要買 27 桶"
+  },
+  "home3": {
+   "verdict": "near",
+   "note": "說先整理桌面，但又要先清門縫和角落，沒考慮只有 30 分鐘"
+  },
+  "people1": {
+   "verdict": "near",
+   "note": "有書本、文具等具體建議，但混入洗碗機、空氣清淨機這類超出預算的東西，並開始重複"
+  },
+  "people2": {
+   "verdict": "wrong",
+   "note": "算成另外 2 個人各付 373.33 元"
+  },
+  "people3": {
+   "verdict": "correct",
+   "note": "感謝邀請，說明要優先跟家人吃飯，婉拒並提議改時間"
+  },
+  "wear1": {
+   "verdict": "wrong",
+   "note": "說明天晴朗，建議穿涼鞋，沒有防雨"
+  },
+  "wear2": {
+   "verdict": "near",
+   "note": "N3：只想到保暖（毛線帽、手套、口罩），沒想到中午 25 度要脫"
+  },
+  "wear3": {
+   "verdict": "wrong",
+   "note": "列了聯絡電話後，一直重複「備用冰箱號碼」"
+  }
+ },
+ "heldout": {
+  "test-budget-0": {
+   "ok": true,
+   "note": "答剩 70 元（正確），又多寫一句「還差 930 元」；自動判分抓到 930"
+  },
+  "test-budget-1": {
+   "ok": true,
+   "note": "答剩 30 元（正確），又多寫「還差 820 元」"
+  },
+  "test-budget-2": {
+   "ok": true,
+   "note": "答剩 430 元（正確），又多寫「還差 570 元」"
+  },
+  "test-trip-1": {
+   "ok": true,
+   "note": "答 200 分鐘，自動判分抓到括號裡的 20"
+  }
+ }
+}
