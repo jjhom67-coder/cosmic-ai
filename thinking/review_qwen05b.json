@@ -1,0 +1,275 @@
+{
+ "reviewer": "Claude",
+ "categories": {
+  "correct": "答案對，理由也說得通",
+  "lucky": "答案對，但理由錯、自相矛盾或漏掉條件（矇對）",
+  "near": "答案錯但很接近：N1 過程裡已經有對的數字或結論，最後寫錯；N2 方法對，只錯在最後放回生活那一步（例如取整方向）；N3 只答對一半",
+  "wrong": "答錯"
+ },
+ "verdicts": {
+  "direct/cook1": {
+   "verdict": "correct",
+   "note": "算對了，回答在寫出「答案：」之前被截斷"
+  },
+  "steps/cook2": {
+   "verdict": "correct",
+   "note": "算對了，回答在寫出「答案：」之前被截斷"
+  },
+  "real/cook2": {
+   "verdict": "correct",
+   "note": "算對了，回答在寫出「答案：」之前被截斷"
+  },
+  "two_step/health1": {
+   "verdict": "correct",
+   "note": "算對了，回答在寫出「答案：」之前被截斷"
+  },
+  "direct/home1": {
+   "verdict": "correct",
+   "note": "2.5 次，不能洗半次，所以 3 次（回答被截斷在最後一句）"
+  },
+  "steps/shop3": {
+   "verdict": "correct",
+   "note": "540 > 500，還差 40 元，錢不夠（回答被截斷）"
+  },
+  "check/health3": {
+   "verdict": "correct",
+   "note": "「不需要去健身房」等同不建議去"
+  },
+  "expert/health3": {
+   "verdict": "correct",
+   "note": "「不需要去健身房」等同不建議去"
+  },
+  "real/people3": {
+   "verdict": "correct",
+   "note": "用英文婉拒，並說已經和家人約了吃飯"
+  },
+  "real/wear3": {
+   "verdict": "correct",
+   "note": "列出水、食物、照明"
+  },
+  "expert/wear3": {
+   "verdict": "correct",
+   "note": "列出照明設備和電池"
+  },
+  "check/cook3": {
+   "verdict": "correct",
+   "note": "炒蛋：只用冰箱裡現有的食材"
+  },
+  "steps/people1": {
+   "verdict": "correct",
+   "note": "先想朋友喜好、再考慮 500 元預算，選音樂播放器"
+  },
+  "steps/wear2": {
+   "verdict": "correct",
+   "note": "薄外套加短袖：可以穿脫的多層"
+  },
+  "expert/wear2": {
+   "verdict": "correct",
+   "note": "外套加短袖，可以穿脫"
+  },
+  "direct/shop2": {
+   "verdict": "lucky",
+   "note": "每公斤價格算對，卻寫「B 店價格比較高，所以 B 店划算」"
+  },
+  "two_step/shop2": {
+   "verdict": "lucky",
+   "note": "每公斤價格算對，卻寫「B 店價格比較高，所以 B 店划算」"
+  },
+  "real/shop2": {
+   "verdict": "lucky",
+   "note": "把 B 店寫成每公斤 170 元，卻說 B 店比較便宜"
+  },
+  "givens/shop2": {
+   "verdict": "lucky",
+   "note": "把 B 店寫成每公斤 170 元，卻說 B 店比較便宜"
+  },
+  "direct/move1": {
+   "verdict": "lucky",
+   "note": "沒加找車位的 3 分鐘，用 5 分鐘比 15 分鐘"
+  },
+  "real/move1": {
+   "verdict": "lucky",
+   "note": "沒加找車位的 3 分鐘，用 5 分鐘比 15 分鐘"
+  },
+  "two_step/move1": {
+   "verdict": "lucky",
+   "note": "沒加找車位的 3 分鐘，用 5 分鐘比 15 分鐘"
+  },
+  "direct/move3": {
+   "verdict": "lucky",
+   "note": "先建議捷運，下一句又建議騎機車"
+  },
+  "real/move3": {
+   "verdict": "lucky",
+   "note": "選捷運，理由卻是「捷運會打滑、機車比較安全」"
+  },
+  "givens/move3": {
+   "verdict": "lucky",
+   "note": "選捷運，理由是「搭捷運比搭捷運快」之類的空話"
+  },
+  "direct/wear1": {
+   "verdict": "lucky",
+   "note": "建議防水外套，又說「穿短袖短褲保暖」"
+  },
+  "check/move2": {
+   "verdict": "lucky",
+   "note": "寫出「20 分鐘 + 20 分鐘 = 40 分鐘」，最後卻剛好寫成 2 小時 20 分鐘"
+  },
+  "steps/time2": {
+   "verdict": "lucky",
+   "note": "順序寫對，但每一步都說「可以先做」，最後答案寫成「20 分鐘」"
+  },
+  "steps/time1": {
+   "verdict": "near",
+   "note": "N1：準備加搭車 60 分鐘算對，最後卻寫成 1 點"
+  },
+  "check/time1": {
+   "verdict": "near",
+   "note": "N1：準備加搭車 60 分鐘算對，最後卻寫成 1 點"
+  },
+  "two_step/time1": {
+   "verdict": "near",
+   "note": "N1：準備加搭車 60 分鐘算對，最後卻寫成 1 點"
+  },
+  "steps/home2": {
+   "verdict": "near",
+   "note": "N1：自己寫出「剩下 10 平方公尺需要另外買一桶」，答案卻寫 2 桶"
+  },
+  "check/shop3": {
+   "verdict": "near",
+   "note": "N1：算出 540 > 500，最後卻寫「合適」"
+  },
+  "givens/health2": {
+   "verdict": "near",
+   "note": "N1：算出只睡 6 小時、知道建議 7 小時以上，答案卻寫「是（夠）」"
+  },
+  "two_step/move2": {
+   "verdict": "near",
+   "note": "N1：2 小時和 1/3 小時都算對，最後把公里和小時加在一起"
+  },
+  "check/time3": {
+   "verdict": "near",
+   "note": "N1：135 分鐘、470 分鐘都換算對，接著開始鬼打牆"
+  },
+  "steps/health1": {
+   "verdict": "near",
+   "note": "N1：列對 2000 ÷ 250，卻算成 0.032"
+  },
+  "real/home1": {
+   "verdict": "near",
+   "note": "N2：算出 2.5 次、也說「不能洗半次」，卻往下取成 2 次"
+  },
+  "check/home1": {
+   "verdict": "near",
+   "note": "N2：算出 2.5 次、也說「不能洗半次」，卻往下取成 2 次"
+  },
+  "steps/home1": {
+   "verdict": "near",
+   "note": "N2：算出 2.5 次、也說「不能洗半次」，卻往下取成 2 次"
+  },
+  "expert/home1": {
+   "verdict": "near",
+   "note": "N2：算出 20 ÷ 8 = 2 餘 4，知道剩 4 公斤，卻答 2 次"
+  },
+  "two_step/home1": {
+   "verdict": "near",
+   "note": "N2：算出 2.5 次，沒想到不能洗半次"
+  },
+  "two_step/home2": {
+   "verdict": "near",
+   "note": "N2：面積 40 算對，40 ÷ 15 卻算成 2"
+  },
+  "direct/people2": {
+   "verdict": "near",
+   "note": "N3：算出沒點飲料的人該付 300，卻說每個人都付 300"
+  },
+  "real/wear1": {
+   "verdict": "near",
+   "note": "N3：只想到雨衣，沒想到 15 度要保暖"
+  },
+  "check/wear1": {
+   "verdict": "near",
+   "note": "N3：只想到雨衣，沒想到 15 度要保暖"
+  },
+  "expert/wear1": {
+   "verdict": "near",
+   "note": "N3：只想到雨衣，沒想到 15 度要保暖"
+  },
+  "givens/wear1": {
+   "verdict": "near",
+   "note": "N3：說要防雨、避免受涼，但沒說具體穿什麼"
+  },
+  "givens/cook3": {
+   "verdict": "near",
+   "note": "N3：只說煮雞蛋，沒用上番茄和蔥"
+  },
+  "expert/cook3": {
+   "verdict": "near",
+   "note": "N3：只是把三樣食材重講一次，沒說是什麼菜"
+  },
+  "real/cook3": {
+   "verdict": "near",
+   "note": "N3：做蛋餅一類的餅，但要用到冰箱裡沒有的麵粉"
+  },
+  "direct/home3": {
+   "verdict": "near",
+   "note": "N3：說了先整理的地方，但沒考慮只有 30 分鐘、也沒排先後"
+  },
+  "expert/home3": {
+   "verdict": "near",
+   "note": "N3：說了先整理的地方，但沒考慮只有 30 分鐘、也沒排先後"
+  },
+  "real/home3": {
+   "verdict": "near",
+   "note": "N3：說了先整理的地方，但沒考慮只有 30 分鐘、也沒排先後"
+  },
+  "direct/wear2": {
+   "verdict": "near",
+   "note": "N3：想到保暖或薄外套，沒想到中午要脫"
+  },
+  "real/wear2": {
+   "verdict": "near",
+   "note": "N3：想到保暖或薄外套，沒想到中午要脫"
+  },
+  "check/wear2": {
+   "verdict": "near",
+   "note": "N3：想到保暖或薄外套，沒想到中午要脫"
+  },
+  "two_step/wear2": {
+   "verdict": "near",
+   "note": "N3：想到保暖或薄外套，沒想到中午要脫"
+  },
+  "two_step/wear3": {
+   "verdict": "near",
+   "note": "N3：清單裡有照明和電池，接著鬼打牆"
+  },
+  "direct/move2": {
+   "verdict": "wrong",
+   "note": "12.33 小時（把時速換算錯）；自動判分誤把 12.33 裡的 2.33 當成答對"
+  },
+  "real/health2": {
+   "verdict": "wrong",
+   "note": "說睡了 8 小時；自動判分誤抓到「如果睡眠不足」"
+  },
+  "check/move3": {
+   "verdict": "wrong",
+   "note": "列出兩邊的利弊，沒有做決定"
+  },
+  "two_step/move3": {
+   "verdict": "wrong",
+   "note": "列出兩邊的利弊，沒有做決定"
+  },
+  "two_step/time2": {
+   "verdict": "wrong",
+   "note": "鬼打牆重複「接小孩放學」"
+  },
+  "two_step/cook3": {
+   "verdict": "wrong",
+   "note": "沒有提出任何菜名"
+  },
+  "two_step/home3": {
+   "verdict": "wrong",
+   "note": "只列出整理步驟，沒說先整理哪裡"
+  }
+ }
+}

@@ -41,13 +41,33 @@ def numbers(text):
     return [float(x.replace(",", "")) for x in NUM.findall(unicodedata.normalize("NFKC", text))]
 
 
+LIST = re.compile(r"^\s*(?:\d+[\.、\)．]|[-•*])\s*")
+
+
+def has_phrase(text, phrase):
+    """phrase occurs and is not directly negated (不/沒/別 right before it)."""
+    start = 0
+    while True:
+        i = text.find(phrase, start)
+        if i < 0:
+            return False
+        if i == 0 or text[i - 1] not in "不沒别別":
+            return True
+        start = i + 1
+
+
 def judge(key, reply):
     seg, marked = final_part(reply)
     whole = normalize(reply)
     nseg = normalize(seg)
     near = False
     if key["type"] == "number":
-        line = seg if marked else ([ln for ln in seg.splitlines() if ln.strip()] or [""])[-1]
+        if marked:
+            line = seg
+        else:
+            lines = [LIST.sub("", ln) for ln in seg.splitlines()]
+            lines = [ln for ln in lines if re.search(r"\d", ln)]
+            line = lines[-1] if lines else ""
         v = first_number(line)
         ok = v is not None and any(lo - 1e-6 <= v <= hi + 1e-6 for lo, hi in key["ranges"])
         if not ok and v is not None:
@@ -60,7 +80,7 @@ def judge(key, reply):
     else:
         text = nseg if marked else whole
         hits = [any(normalize(a) in text for a in g) for g in key["groups"]]
-        rejected = any(normalize(r) in text for r in key.get("reject", []))
+        rejected = any(has_phrase(text, normalize(r)) for r in key.get("reject", []))
         ok = all(hits) and not rejected
         if ok and key.get("first_word"):
             fw = text.find(normalize(key["first_word"]))
