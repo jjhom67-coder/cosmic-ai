@@ -1,0 +1,208 @@
+{"id": "practice-scale-0", "kind": "scale", "q": "咖哩的食譜寫 2 人份要 60 克豬肉，我要做 4 人份，要多少克豬肉？", "answer": {"kind": "num", "value": 120}}
+{"id": "practice-scale-1", "kind": "scale", "q": "湯的食譜寫 5 人份要 200 毫升高湯，我要做 9 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 360}}
+{"id": "practice-scale-2", "kind": "scale", "q": "咖哩的食譜寫 2 人份要 80 克豬肉，我要做 3 人份，要多少克豬肉？", "answer": {"kind": "num", "value": 120}}
+{"id": "practice-scale-3", "kind": "scale", "q": "湯的食譜寫 5 人份要 250 毫升高湯，我要做 2 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 100}}
+{"id": "practice-scale-4", "kind": "scale", "q": "湯的食譜寫 4 人份要 240 毫升高湯，我要做 6 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 360}}
+{"id": "practice-scale-5", "kind": "scale", "q": "鬆餅的食譜寫 4 人份要 80 毫升牛奶，我要做 2 人份，要多少毫升牛奶？", "answer": {"kind": "num", "value": 40}}
+{"id": "practice-scale-6", "kind": "scale", "q": "鬆餅的食譜寫 2 人份要 80 毫升牛奶，我要做 6 人份，要多少毫升牛奶？", "answer": {"kind": "num", "value": 240}}
+{"id": "practice-scale-7", "kind": "scale", "q": "湯的食譜寫 2 人份要 100 毫升高湯，我要做 6 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-scale-8", "kind": "scale", "q": "湯的食譜寫 5 人份要 250 毫升高湯，我要做 6 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-scale-9", "kind": "scale", "q": "蛋糕的食譜寫 3 人份要 180 克糖，我要做 6 人份，要多少克糖？", "answer": {"kind": "num", "value": 360}}
+{"id": "practice-scale-10", "kind": "scale", "q": "湯的食譜寫 4 人份要 80 毫升高湯，我要做 9 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 180}}
+{"id": "practice-scale-11", "kind": "scale", "q": "鬆餅的食譜寫 3 人份要 180 毫升牛奶，我要做 7 人份，要多少毫升牛奶？", "answer": {"kind": "num", "value": 420}}
+{"id": "practice-scale-12", "kind": "scale", "q": "鬆餅的食譜寫 4 人份要 240 毫升牛奶，我要做 9 人份，要多少毫升牛奶？", "answer": {"kind": "num", "value": 540}}
+{"id": "practice-scale-13", "kind": "scale", "q": "咖哩的食譜寫 4 人份要 120 克豬肉，我要做 10 人份，要多少克豬肉？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-scale-14", "kind": "scale", "q": "湯的食譜寫 2 人份要 80 毫升高湯，我要做 6 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 240}}
+{"id": "practice-scale-15", "kind": "scale", "q": "湯的食譜寫 5 人份要 300 毫升高湯，我要做 4 人份，要多少毫升高湯？", "answer": {"kind": "num", "value": 240}}
+{"id": "practice-ceil-0", "kind": "ceil", "q": "烤箱一次最多烤 10 片麵包，總共有 42 片麵包，最少要烤幾次？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-ceil-1", "kind": "ceil", "q": "洗碗機一次最多洗 12 個盤子，總共有 74 個盤子，最少要洗幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-2", "kind": "ceil", "q": "小貨車一次最多載 10 箱，總共有 56 箱，最少要載幾次？", "answer": {"kind": "num", "value": 6}}
+{"id": "practice-ceil-3", "kind": "ceil", "q": "洗碗機一次最多洗 12 個盤子，總共有 32 個盤子，最少要洗幾次？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-ceil-4", "kind": "ceil", "q": "電梯一次最多載 6 人，總共有 41 人，最少要載幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-5", "kind": "ceil", "q": "洗碗機一次最多洗 12 個盤子，總共有 39 個盤子，最少要洗幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-ceil-6", "kind": "ceil", "q": "小貨車一次最多載 4 箱，總共有 15 箱，最少要載幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-ceil-7", "kind": "ceil", "q": "小貨車一次最多載 8 箱，總共有 51 箱，最少要載幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-8", "kind": "ceil", "q": "烤箱一次最多烤 8 片麵包，總共有 38 片麵包，最少要烤幾次？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-ceil-9", "kind": "ceil", "q": "電梯一次最多載 8 人，總共有 55 人，最少要載幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-10", "kind": "ceil", "q": "小貨車一次最多載 10 箱，總共有 64 箱，最少要載幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-11", "kind": "ceil", "q": "洗碗機一次最多洗 4 個盤子，總共有 22 個盤子，最少要洗幾次？", "answer": {"kind": "num", "value": 6}}
+{"id": "practice-ceil-12", "kind": "ceil", "q": "小貨車一次最多載 10 箱，總共有 58 箱，最少要載幾次？", "answer": {"kind": "num", "value": 6}}
+{"id": "practice-ceil-13", "kind": "ceil", "q": "烤箱一次最多烤 8 片麵包，總共有 33 片麵包，最少要烤幾次？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-ceil-14", "kind": "ceil", "q": "烤箱一次最多烤 8 片麵包，總共有 49 片麵包，最少要烤幾次？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-ceil-15", "kind": "ceil", "q": "小貨車一次最多載 12 箱，總共有 45 箱，最少要載幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-paint-0", "kind": "paint", "q": "要刷 2 面牆，每面 15 平方公尺，一罐能刷 16 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-1", "kind": "paint", "q": "要刷 2 面牆，每面 6 平方公尺，一罐能刷 10 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-2", "kind": "paint", "q": "要刷 2 面牆，每面 9 平方公尺，一罐能刷 14 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-3", "kind": "paint", "q": "要刷 2 面牆，每面 15 平方公尺，一罐能刷 14 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-paint-4", "kind": "paint", "q": "要刷 4 面牆，每面 6 平方公尺，一罐能刷 14 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-5", "kind": "paint", "q": "要刷 4 面牆，每面 15 平方公尺，一罐能刷 14 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-paint-6", "kind": "paint", "q": "要刷 4 面牆，每面 12 平方公尺，一罐能刷 17 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-paint-7", "kind": "paint", "q": "要刷 5 面牆，每面 6 平方公尺，一罐能刷 11 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-paint-8", "kind": "paint", "q": "要刷 5 面牆，每面 9 平方公尺，一罐能刷 20 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-paint-9", "kind": "paint", "q": "要刷 4 面牆，每面 6 平方公尺，一罐能刷 16 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-10", "kind": "paint", "q": "要刷 5 面牆，每面 6 平方公尺，一罐能刷 14 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-paint-11", "kind": "paint", "q": "要刷 5 面牆，每面 8 平方公尺，一罐能刷 11 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-paint-12", "kind": "paint", "q": "要刷 5 面牆，每面 15 平方公尺，一罐能刷 20 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-paint-13", "kind": "paint", "q": "要刷 5 面牆，每面 8 平方公尺，一罐能刷 25 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-paint-14", "kind": "paint", "q": "要刷 5 面牆，每面 15 平方公尺，一罐能刷 16 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-paint-15", "kind": "paint", "q": "要刷 2 面牆，每面 9 平方公尺，一罐能刷 10 平方公尺，最少要買幾罐？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-budget-0", "kind": "budget", "q": "我有 550 元，想買 540 元的書包和 240 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 230}}
+{"id": "practice-budget-1", "kind": "budget", "q": "我有 500 元，想買 870 元的鞋子和 210 元的襪子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 580}}
+{"id": "practice-budget-2", "kind": "budget", "q": "我有 600 元，想買 860 元的書包和 70 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 330}}
+{"id": "practice-budget-3", "kind": "budget", "q": "我有 1100 元，想買 730 元的耳機和 150 元的手機殼。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 220}}
+{"id": "practice-budget-4", "kind": "budget", "q": "我有 850 元，想買 630 元的書包和 170 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 50}}
+{"id": "practice-budget-5", "kind": "budget", "q": "我有 600 元，想買 410 元的書包和 320 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 130}}
+{"id": "practice-budget-6", "kind": "budget", "q": "我有 750 元，想買 280 元的鞋子和 290 元的襪子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 180}}
+{"id": "practice-budget-7", "kind": "budget", "q": "我有 800 元，想買 780 元的耳機和 60 元的手機殼。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 40}}
+{"id": "practice-budget-8", "kind": "budget", "q": "我有 300 元，想買 660 元的耳機和 230 元的手機殼。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 590}}
+{"id": "practice-budget-9", "kind": "budget", "q": "我有 500 元，想買 400 元的書包和 250 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 150}}
+{"id": "practice-budget-10", "kind": "budget", "q": "我有 700 元，想買 690 元的鞋子和 180 元的襪子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 170}}
+{"id": "practice-budget-11", "kind": "budget", "q": "我有 1150 元，想買 270 元的耳機和 290 元的手機殼。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 590}}
+{"id": "practice-budget-12", "kind": "budget", "q": "我有 1150 元，想買 830 元的鞋子和 360 元的襪子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 40}}
+{"id": "practice-budget-13", "kind": "budget", "q": "我有 400 元，想買 230 元的書包和 70 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 100}}
+{"id": "practice-budget-14", "kind": "budget", "q": "我有 1150 元，想買 360 元的書包和 150 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 640}}
+{"id": "practice-budget-15", "kind": "budget", "q": "我有 1100 元，想買 490 元的書包和 260 元的鉛筆盒。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 350}}
+{"id": "practice-clock_add-0", "kind": "clock_add", "q": "籃球比賽晚上 6 點 30 分開始，進行 2 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [8, 45]}}
+{"id": "practice-clock_add-1", "kind": "clock_add", "q": "籃球比賽晚上 4 點 45 分開始，進行 3 小時 30 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [8, 15]}}
+{"id": "practice-clock_add-2", "kind": "clock_add", "q": "演唱會晚上 9 點 10 分開始，進行 2 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [11, 25]}}
+{"id": "practice-clock_add-3", "kind": "clock_add", "q": "籃球比賽晚上 2 點 40 分開始，進行 1 小時 20 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [4, 0]}}
+{"id": "practice-clock_add-4", "kind": "clock_add", "q": "籃球比賽晚上 2 點 45 分開始，進行 3 小時 30 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [6, 15]}}
+{"id": "practice-clock_add-5", "kind": "clock_add", "q": "演唱會晚上 9 點 20 分開始，進行 3 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [12, 35]}}
+{"id": "practice-clock_add-6", "kind": "clock_add", "q": "籃球比賽晚上 6 點 30 分開始，進行 3 小時 40 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [10, 10]}}
+{"id": "practice-clock_add-7", "kind": "clock_add", "q": "演唱會晚上 8 點 30 分開始，進行 1 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [9, 45]}}
+{"id": "practice-clock_add-8", "kind": "clock_add", "q": "籃球比賽晚上 1 點 45 分開始，進行 3 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [5, 0]}}
+{"id": "practice-clock_add-9", "kind": "clock_add", "q": "演唱會晚上 7 點 10 分開始，進行 1 小時 20 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [8, 30]}}
+{"id": "practice-clock_add-10", "kind": "clock_add", "q": "演唱會晚上 7 點 20 分開始，進行 1 小時 30 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [8, 50]}}
+{"id": "practice-clock_add-11", "kind": "clock_add", "q": "演唱會晚上 4 點 20 分開始，進行 3 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [7, 35]}}
+{"id": "practice-clock_add-12", "kind": "clock_add", "q": "籃球比賽晚上 7 點 45 分開始，進行 2 小時 40 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [10, 25]}}
+{"id": "practice-clock_add-13", "kind": "clock_add", "q": "籃球比賽晚上 8 點 30 分開始，進行 1 小時 20 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [9, 50]}}
+{"id": "practice-clock_add-14", "kind": "clock_add", "q": "會議晚上 6 點 10 分開始，進行 1 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [7, 25]}}
+{"id": "practice-clock_add-15", "kind": "clock_add", "q": "籃球比賽晚上 6 點 40 分開始，進行 2 小時 25 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [9, 5]}}
+{"id": "practice-clock_back-0", "kind": "clock_back", "q": "我要在早上 7 點以前到車站，騎車要 25 分鐘，出門前要準備 30 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 5]}}
+{"id": "practice-clock_back-1", "kind": "clock_back", "q": "我要在早上 9 點以前到學校，走路要 45 分鐘，出門前要準備 30 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [7, 45]}}
+{"id": "practice-clock_back-2", "kind": "clock_back", "q": "我要在早上 9 點 15 分以前到醫院，坐公車要 20 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 40]}}
+{"id": "practice-clock_back-3", "kind": "clock_back", "q": "我要在早上 8 點以前到車站，騎車要 25 分鐘，出門前要準備 10 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [7, 25]}}
+{"id": "practice-clock_back-4", "kind": "clock_back", "q": "我要在早上 7 點 30 分以前到車站，騎車要 15 分鐘，出門前要準備 20 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 55]}}
+{"id": "practice-clock_back-5", "kind": "clock_back", "q": "我要在早上 10 點 15 分以前到學校，走路要 15 分鐘，出門前要準備 20 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [9, 40]}}
+{"id": "practice-clock_back-6", "kind": "clock_back", "q": "我要在早上 9 點 15 分以前到學校，走路要 20 分鐘，出門前要準備 20 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 35]}}
+{"id": "practice-clock_back-7", "kind": "clock_back", "q": "我要在早上 7 點以前到學校，走路要 20 分鐘，出門前要準備 10 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 30]}}
+{"id": "practice-clock_back-8", "kind": "clock_back", "q": "我要在早上 10 點以前到學校，走路要 25 分鐘，出門前要準備 10 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [9, 25]}}
+{"id": "practice-clock_back-9", "kind": "clock_back", "q": "我要在早上 7 點以前到醫院，坐公車要 40 分鐘，出門前要準備 10 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 10]}}
+{"id": "practice-clock_back-10", "kind": "clock_back", "q": "我要在早上 9 點 30 分以前到車站，騎車要 30 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 45]}}
+{"id": "practice-clock_back-11", "kind": "clock_back", "q": "我要在早上 9 點以前到學校，走路要 35 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 10]}}
+{"id": "practice-clock_back-12", "kind": "clock_back", "q": "我要在早上 8 點以前到學校，走路要 45 分鐘，出門前要準備 20 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 55]}}
+{"id": "practice-clock_back-13", "kind": "clock_back", "q": "我要在早上 7 點 15 分以前到車站，騎車要 20 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 40]}}
+{"id": "practice-clock_back-14", "kind": "clock_back", "q": "我要在早上 7 點 15 分以前到學校，走路要 45 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 15]}}
+{"id": "practice-clock_back-15", "kind": "clock_back", "q": "我要在早上 9 點 30 分以前到學校，走路要 35 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 40]}}
+{"id": "practice-promo-0", "kind": "promo", "q": "飯糰一個 50 元，買三送一，我想要 8 個，要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-promo-1", "kind": "promo", "q": "麵包一個 25 元，買三送一，我想要 12 個，要付多少錢？", "answer": {"kind": "num", "value": 225}}
+{"id": "practice-promo-2", "kind": "promo", "q": "麵包一個 45 元，買二送一，我想要 12 個，要付多少錢？", "answer": {"kind": "num", "value": 360}}
+{"id": "practice-promo-3", "kind": "promo", "q": "麵包一個 45 元，買二送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 180}}
+{"id": "practice-promo-4", "kind": "promo", "q": "麵包一個 35 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 105}}
+{"id": "practice-promo-5", "kind": "promo", "q": "咖啡一個 25 元，買一送一，我想要 8 個，要付多少錢？", "answer": {"kind": "num", "value": 100}}
+{"id": "practice-promo-6", "kind": "promo", "q": "麵包一個 45 元，買一送一，我想要 8 個，要付多少錢？", "answer": {"kind": "num", "value": 180}}
+{"id": "practice-promo-7", "kind": "promo", "q": "飯糰一個 30 元，買二送一，我想要 9 個，要付多少錢？", "answer": {"kind": "num", "value": 180}}
+{"id": "practice-promo-8", "kind": "promo", "q": "咖啡一個 25 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 75}}
+{"id": "practice-promo-9", "kind": "promo", "q": "飯糰一個 30 元，買三送一，我想要 12 個，要付多少錢？", "answer": {"kind": "num", "value": 270}}
+{"id": "practice-promo-10", "kind": "promo", "q": "咖啡一個 50 元，買二送一，我想要 12 個，要付多少錢？", "answer": {"kind": "num", "value": 400}}
+{"id": "practice-promo-11", "kind": "promo", "q": "咖啡一個 50 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 100}}
+{"id": "practice-promo-12", "kind": "promo", "q": "麵包一個 40 元，買三送一，我想要 12 個，要付多少錢？", "answer": {"kind": "num", "value": 360}}
+{"id": "practice-promo-13", "kind": "promo", "q": "飯糰一個 50 元，買二送一，我想要 9 個，要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-promo-14", "kind": "promo", "q": "咖啡一個 45 元，買三送一，我想要 16 個，要付多少錢？", "answer": {"kind": "num", "value": 540}}
+{"id": "practice-promo-15", "kind": "promo", "q": "麵包一個 50 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 100}}
+{"id": "practice-split-0", "kind": "split", "q": "5 個人去烤肉，總共 1490 元。其中 4 個人各點了一杯 60 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "practice-split-1", "kind": "split", "q": "4 個人去烤肉，總共 1380 元。其中 3 個人各點了一杯 60 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-split-2", "kind": "split", "q": "3 個人去火鍋，總共 760 元。其中 2 個人各點了一杯 80 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 200}}
+{"id": "practice-split-3", "kind": "split", "q": "5 個人去烤肉，總共 1570 元。其中 4 個人各點了一杯 80 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "practice-split-4", "kind": "split", "q": "4 個人去烤肉，總共 1240 元。其中 3 個人各點了一杯 80 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "practice-split-5", "kind": "split", "q": "4 個人去烤肉，總共 1440 元。其中 3 個人各點了一杯 80 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-split-6", "kind": "split", "q": "5 個人去火鍋，總共 1200 元。其中 4 個人各點了一杯 50 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 200}}
+{"id": "practice-split-7", "kind": "split", "q": "4 個人去烤肉，總共 1320 元。其中 3 個人各點了一杯 40 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-split-8", "kind": "split", "q": "3 個人去烤肉，總共 1130 元。其中 2 個人各點了一杯 40 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 350}}
+{"id": "practice-split-9", "kind": "split", "q": "4 個人去烤肉，總共 1640 元。其中 3 個人各點了一杯 80 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 350}}
+{"id": "practice-split-10", "kind": "split", "q": "3 個人去火鍋，總共 1130 元。其中 2 個人各點了一杯 40 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 350}}
+{"id": "practice-split-11", "kind": "split", "q": "3 個人去火鍋，總共 1020 元。其中 2 個人各點了一杯 60 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-split-12", "kind": "split", "q": "4 個人去烤肉，總共 1120 元。其中 3 個人各點了一杯 40 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "practice-split-13", "kind": "split", "q": "5 個人去火鍋，總共 1160 元。其中 4 個人各點了一杯 40 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 200}}
+{"id": "practice-split-14", "kind": "split", "q": "4 個人去烤肉，總共 1150 元。其中 3 個人各點了一杯 50 元的啤酒，另一個人沒點。啤酒以外的餐點大家平分，沒點啤酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "practice-split-15", "kind": "split", "q": "3 個人去火鍋，總共 1000 元。其中 2 個人各點了一杯 50 元的果汁，另一個人沒點。果汁以外的餐點大家平分，沒點果汁的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "practice-trip-0", "kind": "trip", "q": "坐火車走 160 公里，時速 80 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 150}}
+{"id": "practice-trip-1", "kind": "trip", "q": "騎機車走 160 公里，時速 80 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 150}}
+{"id": "practice-trip-2", "kind": "trip", "q": "坐火車走 30 公里，時速 30 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 90}}
+{"id": "practice-trip-3", "kind": "trip", "q": "騎機車走 50 公里，時速 50 公里，中途休息 10 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 70}}
+{"id": "practice-trip-4", "kind": "trip", "q": "騎機車走 240 公里，時速 80 公里，中途休息 10 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 190}}
+{"id": "practice-trip-5", "kind": "trip", "q": "坐火車走 40 公里，時速 40 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 80}}
+{"id": "practice-trip-6", "kind": "trip", "q": "坐火車走 180 公里，時速 60 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 200}}
+{"id": "practice-trip-7", "kind": "trip", "q": "坐火車走 100 公里，時速 50 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 150}}
+{"id": "practice-trip-8", "kind": "trip", "q": "坐火車走 160 公里，時速 80 公里，中途休息 10 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 130}}
+{"id": "practice-trip-9", "kind": "trip", "q": "坐火車走 60 公里，時速 60 公里，中途休息 10 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 70}}
+{"id": "practice-trip-10", "kind": "trip", "q": "坐火車走 240 公里，時速 80 公里，中途休息 15 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 195}}
+{"id": "practice-trip-11", "kind": "trip", "q": "坐火車走 240 公里，時速 80 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 210}}
+{"id": "practice-trip-12", "kind": "trip", "q": "坐火車走 80 公里，時速 40 公里，中途休息 15 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 135}}
+{"id": "practice-trip-13", "kind": "trip", "q": "坐火車走 80 公里，時速 80 公里，中途休息 30 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 90}}
+{"id": "practice-trip-14", "kind": "trip", "q": "坐火車走 120 公里，時速 60 公里，中途休息 10 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 130}}
+{"id": "practice-trip-15", "kind": "trip", "q": "坐火車走 120 公里，時速 40 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 200}}
+{"id": "practice-unit-0", "kind": "unit", "q": "一包米有 25 公斤，一天吃 5 公斤，可以用幾天？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-unit-1", "kind": "unit", "q": "一瓶水有 20 毫升，一次倒 4 毫升，可以用幾次？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-unit-2", "kind": "unit", "q": "一包米有 18 公斤，一天吃 6 公斤，可以用幾天？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-unit-3", "kind": "unit", "q": "一瓶水有 36 毫升，一次倒 4 毫升，可以用幾次？", "answer": {"kind": "num", "value": 9}}
+{"id": "practice-unit-4", "kind": "unit", "q": "一瓶水有 30 毫升，一次倒 3 毫升，可以用幾次？", "answer": {"kind": "num", "value": 10}}
+{"id": "practice-unit-5", "kind": "unit", "q": "一瓶水有 25 毫升，一次倒 5 毫升，可以用幾次？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-unit-6", "kind": "unit", "q": "一瓶水有 18 毫升，一次倒 6 毫升，可以用幾次？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-unit-7", "kind": "unit", "q": "一瓶水有 24 毫升，一次倒 6 毫升，可以用幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-unit-8", "kind": "unit", "q": "一瓶水有 16 毫升，一次倒 2 毫升，可以用幾次？", "answer": {"kind": "num", "value": 8}}
+{"id": "practice-unit-9", "kind": "unit", "q": "一包米有 15 公斤，一天吃 5 公斤，可以用幾天？", "answer": {"kind": "num", "value": 3}}
+{"id": "practice-unit-10", "kind": "unit", "q": "一包米有 30 公斤，一天吃 6 公斤，可以用幾天？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-unit-11", "kind": "unit", "q": "一包米有 35 公斤，一天吃 5 公斤，可以用幾天？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-unit-12", "kind": "unit", "q": "一瓶水有 33 毫升，一次倒 3 毫升，可以用幾次？", "answer": {"kind": "num", "value": 11}}
+{"id": "practice-unit-13", "kind": "unit", "q": "一包米有 24 公斤，一天吃 3 公斤，可以用幾天？", "answer": {"kind": "num", "value": 8}}
+{"id": "practice-unit-14", "kind": "unit", "q": "一瓶水有 8 毫升，一次倒 2 毫升，可以用幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-unit-15", "kind": "unit", "q": "一瓶水有 55 毫升，一次倒 5 毫升，可以用幾次？", "answer": {"kind": "num", "value": 11}}
+{"id": "practice-sleep-0", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 7 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 10}}
+{"id": "practice-sleep-1", "kind": "sleep", "q": "晚上 10 點睡覺，隔天早上 6 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 8}}
+{"id": "practice-sleep-2", "kind": "sleep", "q": "晚上 11 點睡覺，隔天早上 8 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 9}}
+{"id": "practice-sleep-3", "kind": "sleep", "q": "晚上 10 點睡覺，隔天早上 7 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 9}}
+{"id": "practice-sleep-4", "kind": "sleep", "q": "晚上 11 點睡覺，隔天早上 6 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-sleep-5", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 5 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 8}}
+{"id": "practice-sleep-6", "kind": "sleep", "q": "晚上 11 點睡覺，隔天早上 7 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 8}}
+{"id": "practice-sleep-7", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 8 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 11}}
+{"id": "practice-sleep-8", "kind": "sleep", "q": "晚上 10 點睡覺，隔天早上 8 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 10}}
+{"id": "practice-sleep-9", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 6 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 9}}
+{"id": "practice-sleep-10", "kind": "sleep", "q": "晚上 11 點睡覺，隔天早上 5 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 6}}
+{"id": "practice-sleep-11", "kind": "sleep", "q": "晚上 10 點睡覺，隔天早上 5 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 7}}
+{"id": "practice-clock_back_easy-0", "kind": "clock_back_easy", "q": "我要在 11 點以前到學校，走路要 90 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 30]}}
+{"id": "practice-clock_back_easy-1", "kind": "clock_back_easy", "q": "我要在 11 點以前到車站，騎車要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [10, 0]}}
+{"id": "practice-clock_back_easy-2", "kind": "clock_back_easy", "q": "我要在 9 點以前到醫院，坐公車要 90 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [7, 30]}}
+{"id": "practice-clock_back_easy-3", "kind": "clock_back_easy", "q": "我要在 10 點以前到車站，騎車要 30 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 30]}}
+{"id": "practice-clock_back_easy-4", "kind": "clock_back_easy", "q": "我要在 11 點以前到車站，騎車要 90 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 30]}}
+{"id": "practice-clock_back_easy-5", "kind": "clock_back_easy", "q": "我要在 10 點以前到醫院，坐公車要 30 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 30]}}
+{"id": "practice-clock_back_easy-6", "kind": "clock_back_easy", "q": "我要在 11 點以前到醫院，坐公車要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [10, 0]}}
+{"id": "practice-clock_back_easy-7", "kind": "clock_back_easy", "q": "我要在 9 點以前到學校，走路要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [8, 0]}}
+{"id": "practice-clock_back_easy-8", "kind": "clock_back_easy", "q": "我要在 8 點以前到車站，騎車要 90 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [6, 30]}}
+{"id": "practice-clock_back_easy-9", "kind": "clock_back_easy", "q": "我要在 10 點以前到學校，走路要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 0]}}
+{"id": "practice-clock_back_easy-10", "kind": "clock_back_easy", "q": "我要在 8 點以前到學校，走路要 30 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [7, 30]}}
+{"id": "practice-clock_back_easy-11", "kind": "clock_back_easy", "q": "我要在 7 點以前到車站，騎車要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [6, 0]}}
+{"id": "practice-clock_back_easy-12", "kind": "clock_back_easy", "q": "我要在 9 點以前到醫院，坐公車要 30 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [8, 30]}}
+{"id": "practice-clock_back_easy-13", "kind": "clock_back_easy", "q": "我要在 10 點以前到醫院，坐公車要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [9, 0]}}
+{"id": "practice-clock_back_easy-14", "kind": "clock_back_easy", "q": "我要在 11 點以前到學校，走路要 30 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [10, 30]}}
+{"id": "practice-clock_back_easy-15", "kind": "clock_back_easy", "q": "我要在 7 點以前到醫院，坐公車要 60 分鐘，最晚幾點幾分要出門？", "answer": {"kind": "time", "value": [6, 0]}}
+{"id": "practice-promo_easy-0", "kind": "promo_easy", "q": "咖啡一個 20 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 60}}
+{"id": "practice-promo_easy-1", "kind": "promo_easy", "q": "飯糰一個 40 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 80}}
+{"id": "practice-promo_easy-2", "kind": "promo_easy", "q": "飯糰一個 30 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 60}}
+{"id": "practice-promo_easy-3", "kind": "promo_easy", "q": "飯糰一個 20 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 40}}
+{"id": "practice-promo_easy-4", "kind": "promo_easy", "q": "飯糰一個 20 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 60}}
+{"id": "practice-promo_easy-5", "kind": "promo_easy", "q": "咖啡一個 30 元，買一送一，我想要 2 個，要付多少錢？", "answer": {"kind": "num", "value": 30}}
+{"id": "practice-promo_easy-6", "kind": "promo_easy", "q": "咖啡一個 40 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 80}}
+{"id": "practice-promo_easy-7", "kind": "promo_easy", "q": "麵包一個 30 元，買一送一，我想要 2 個，要付多少錢？", "answer": {"kind": "num", "value": 30}}
+{"id": "practice-promo_easy-8", "kind": "promo_easy", "q": "咖啡一個 30 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 90}}
+{"id": "practice-promo_easy-9", "kind": "promo_easy", "q": "飯糰一個 30 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 90}}
+{"id": "practice-promo_easy-10", "kind": "promo_easy", "q": "飯糰一個 10 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 20}}
+{"id": "practice-promo_easy-11", "kind": "promo_easy", "q": "麵包一個 40 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 120}}
+{"id": "practice-promo_easy-12", "kind": "promo_easy", "q": "飯糰一個 10 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 30}}
+{"id": "practice-promo_easy-13", "kind": "promo_easy", "q": "麵包一個 20 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 40}}
+{"id": "practice-promo_easy-14", "kind": "promo_easy", "q": "麵包一個 10 元，買一送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 30}}
+{"id": "practice-promo_easy-15", "kind": "promo_easy", "q": "麵包一個 30 元，買一送一，我想要 4 個，要付多少錢？", "answer": {"kind": "num", "value": 60}}
+{"id": "practice-sleep_easy-0", "kind": "sleep_easy", "q": "晚上 11 點睡覺，隔天凌晨 3 點醒來，睡了幾個小時？", "answer": {"kind": "num", "value": 4}}
+{"id": "practice-sleep_easy-1", "kind": "sleep_easy", "q": "晚上 11 點睡覺，隔天凌晨 1 點醒來，睡了幾個小時？", "answer": {"kind": "num", "value": 2}}
+{"id": "practice-sleep_easy-2", "kind": "sleep_easy", "q": "晚上 11 點睡覺，隔天凌晨 4 點醒來，睡了幾個小時？", "answer": {"kind": "num", "value": 5}}
+{"id": "practice-sleep_easy-3", "kind": "sleep_easy", "q": "晚上 11 點睡覺，隔天凌晨 2 點醒來，睡了幾個小時？", "answer": {"kind": "num", "value": 3}}

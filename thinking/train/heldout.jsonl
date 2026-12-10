@@ -1,0 +1,33 @@
+{"id": "test-scale-0", "kind": "scale", "q": "奶茶的食譜寫 5 人份要 125 毫升紅茶，我要做 4 人份，要多少毫升紅茶？", "answer": {"kind": "num", "value": 100}}
+{"id": "test-scale-1", "kind": "scale", "q": "披薩的食譜寫 3 人份要 75 克起司，我要做 4 人份，要多少克起司？", "answer": {"kind": "num", "value": 100}}
+{"id": "test-scale-2", "kind": "scale", "q": "奶茶的食譜寫 5 人份要 250 毫升紅茶，我要做 3 人份，要多少毫升紅茶？", "answer": {"kind": "num", "value": 150}}
+{"id": "test-ceil-0", "kind": "ceil", "q": "箱子一次最多裝 5 本書，總共有 27 本書，最少要裝幾次？", "answer": {"kind": "num", "value": 6}}
+{"id": "test-ceil-1", "kind": "ceil", "q": "箱子一次最多裝 8 本書，總共有 26 本書，最少要裝幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "test-ceil-2", "kind": "ceil", "q": "箱子一次最多裝 12 本書，總共有 46 本書，最少要裝幾次？", "answer": {"kind": "num", "value": 4}}
+{"id": "test-paint-0", "kind": "paint", "q": "要刷 2 面圍牆，每面 15 平方公尺，一桶能刷 11 平方公尺，最少要買幾桶？", "answer": {"kind": "num", "value": 3}}
+{"id": "test-paint-1", "kind": "paint", "q": "要刷 4 面圍牆，每面 12 平方公尺，一桶能刷 10 平方公尺，最少要買幾桶？", "answer": {"kind": "num", "value": 5}}
+{"id": "test-paint-2", "kind": "paint", "q": "要刷 2 面圍牆，每面 12 平方公尺，一桶能刷 14 平方公尺，最少要買幾桶？", "answer": {"kind": "num", "value": 2}}
+{"id": "test-budget-0", "kind": "budget", "q": "我有 1000 元，想買 830 元的吹風機和 100 元的梳子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 70}}
+{"id": "test-budget-1", "kind": "budget", "q": "我有 850 元，想買 740 元的外套和 80 元的帽子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 30}}
+{"id": "test-budget-2", "kind": "budget", "q": "我有 1000 元，想買 420 元的外套和 150 元的帽子。買完還剩多少錢？如果錢不夠，還差多少錢？", "answer": {"kind": "num", "value": 430}}
+{"id": "test-clock_add-0", "kind": "clock_add", "q": "電影晚上 9 點 50 分開始，進行 1 小時 15 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [11, 5]}}
+{"id": "test-clock_add-1", "kind": "clock_add", "q": "電影晚上 1 點 20 分開始，進行 2 小時 30 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [3, 50]}}
+{"id": "test-clock_add-2", "kind": "clock_add", "q": "電影晚上 7 點 50 分開始，進行 1 小時 20 分鐘，晚上幾點幾分結束？", "answer": {"kind": "time", "value": [9, 10]}}
+{"id": "test-clock_back-0", "kind": "clock_back", "q": "我要在早上 7 點 30 分以前到機場，坐捷運要 25 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [6, 50]}}
+{"id": "test-clock_back-1", "kind": "clock_back", "q": "我要在早上 8 點以前到機場，坐捷運要 40 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [7, 5]}}
+{"id": "test-clock_back-2", "kind": "clock_back", "q": "我要在早上 9 點 30 分以前到機場，坐捷運要 45 分鐘，出門前要準備 15 分鐘，最晚幾點幾分要開始準備？", "answer": {"kind": "time", "value": [8, 30]}}
+{"id": "test-promo-0", "kind": "promo", "q": "布丁一個 50 元，買二送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 200}}
+{"id": "test-promo-1", "kind": "promo", "q": "優格一個 50 元，買三送一，我想要 16 個，要付多少錢？", "answer": {"kind": "num", "value": 600}}
+{"id": "test-promo-2", "kind": "promo", "q": "優格一個 45 元，買二送一，我想要 6 個，要付多少錢？", "answer": {"kind": "num", "value": 180}}
+{"id": "test-split-0", "kind": "split", "q": "3 個人去聚餐，總共 1000 元。其中 2 個人各點了一杯 50 元的紅酒，另一個人沒點。紅酒以外的餐點大家平分，沒點紅酒的人要付多少錢？", "answer": {"kind": "num", "value": 300}}
+{"id": "test-split-1", "kind": "split", "q": "3 個人去聚餐，總共 910 元。其中 2 個人各點了一杯 80 元的紅酒，另一個人沒點。紅酒以外的餐點大家平分，沒點紅酒的人要付多少錢？", "answer": {"kind": "num", "value": 250}}
+{"id": "test-split-2", "kind": "split", "q": "5 個人去聚餐，總共 1990 元。其中 4 個人各點了一杯 60 元的紅酒，另一個人沒點。紅酒以外的餐點大家平分，沒點紅酒的人要付多少錢？", "answer": {"kind": "num", "value": 350}}
+{"id": "test-trip-0", "kind": "trip", "q": "開車走 50 公里，時速 50 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 80}}
+{"id": "test-trip-1", "kind": "trip", "q": "開車走 90 公里，時速 30 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 200}}
+{"id": "test-trip-2", "kind": "trip", "q": "開車走 80 公里，時速 80 公里，中途休息 20 分鐘，總共要幾分鐘？", "answer": {"kind": "num", "value": 80}}
+{"id": "test-unit-0", "kind": "unit", "q": "一桶油有 45 公升，一個月用 5 公升，可以用幾個月？", "answer": {"kind": "num", "value": 9}}
+{"id": "test-unit-1", "kind": "unit", "q": "一卷膠帶有 45 公尺，一次用 5 公尺，可以用幾次？", "answer": {"kind": "num", "value": 9}}
+{"id": "test-unit-2", "kind": "unit", "q": "一卷膠帶有 44 公尺，一次用 4 公尺，可以用幾次？", "answer": {"kind": "num", "value": 11}}
+{"id": "test-sleep-0", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 5 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 8}}
+{"id": "test-sleep-1", "kind": "sleep", "q": "晚上 11 點睡覺，隔天早上 8 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 9}}
+{"id": "test-sleep-2", "kind": "sleep", "q": "晚上 9 點睡覺，隔天早上 7 點起床，總共睡了幾個小時？", "answer": {"kind": "num", "value": 10}}

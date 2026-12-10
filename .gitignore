@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# self-training adapters (large weight files)
+thinking/train/runs/*/adapter_r*/
