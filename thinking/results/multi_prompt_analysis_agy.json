@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "source": "thinking/results/multi_prompt_qwen05b.json",
+  "summary": {
+    "P1_direct": {"label": "提示A：直接生活問答", "correct": 8, "near_miss": 8, "far_wrong": 8},
+    "P2_teach": {"label": "提示B：教小朋友講理由", "correct": 6, "near_miss": 15, "far_wrong": 3},
+    "P3_check": {"label": "提示C：抓條件再檢查", "correct": 4, "near_miss": 14, "far_wrong": 6},
+    "any_prompt_correct": 11,
+    "any_prompt_correct_or_near_miss": 23
+  },
+  "common_winning_patterns": [
+    {"name": "短鏈條一步到位（≤2步）", "count": 10, "examples": ["health1 (2000÷250=8)", "cook2 (3×1.2=3.6)", "move1 (5+3=8<15)"]},
+    {"name": "套用真實生活常識（自動進位/安全優先）", "count": 5, "examples": ["home1 (2.5次→不能洗半次→3次)", "health3 (感冒運動會加重→不去)", "wear1 (15度+雨→防水外套+雨衣)"]},
+    {"name": "直接給出具體行動或優先順序", "count": 5, "examples": ["time2 (先洗衣服→買菜→接小孩)", "people3 (禮貌寫出婉拒話術)", "home3 (先整理床鋪)"]}
+  ],
+  "near_miss_types": [
+    {"name": "思路全對但話太多寫不完（半途截斷）", "count": 14, "pct": 37.8, "examples": ["cook1 算對75克差乘6", "home2 算對40㎡差除15", "time1 列對40+20", "move2 列對120÷60+20分"]},
+    {"name": "算對或背對，但最後結論寫反/自打嘴巴", "count": 9, "pct": 24.3, "examples": ["shop3 算對540卻說500夠", "health2 說睡不夠又叫你繼續睡6小時", "move3 結論對但理由反"]},
+    {"name": "方向對但漏掉一個隱藏條件", "count": 8, "pct": 21.6, "examples": ["move1 漏加找車位3分鐘", "wear1 只顧雨衣漏了15度", "people2 只扣一次80元"]},
+    {"name": "前面答對後面鬼打牆", "count": 6, "pct": 16.2, "examples": ["people1 重複茶葉咖啡", "wear3 重複防護裝備"]}
+  ],
+  "matrix": [
+    {"id": "shop1", "domain": "買東西", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P2懂買二送一規則但後面算錯"},
+    {"id": "shop2", "domain": "買東西", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P3列對每公斤除法但被截斷"},
+    {"id": "shop3", "domain": "買東西", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P1/P2都算對540，P1卻說500夠買"},
+    {"id": "time1", "domain": "時間安排", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P2列對40+20差最後減法"},
+    {"id": "time2", "domain": "時間安排", "P1": "CORRECT", "P2": "CORRECT", "P3": "NEAR_MISS", "note": "P1/P2都排出先洗衣服再出門"},
+    {"id": "time3", "domain": "時間安排", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P2猜10點只差5分鐘但理由亂"},
+    {"id": "cook1", "domain": "做菜", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P2/P3都算對每人75克，只差×6"},
+    {"id": "cook2", "domain": "做菜", "P1": "NEAR_MISS", "P2": "CORRECT", "P3": "NEAR_MISS", "note": "P2算對3.6杯；P1/P3比例對但截斷"},
+    {"id": "cook3", "domain": "做菜", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P2想到炒蔥花差一步變番茄炒蛋"},
+    {"id": "move1", "domain": "交通", "P1": "NEAR_MISS", "P2": "FAR_WRONG", "P3": "CORRECT", "note": "P3算對5+3=8<15；P1漏加3分鐘"},
+    {"id": "move2", "domain": "交通", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P2/P3都列對距離÷時速+休息"},
+    {"id": "move3", "domain": "交通", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P2/P3結論對搭捷運但理由歪掉"},
+    {"id": "health1", "domain": "健康", "P1": "CORRECT", "P2": "CORRECT", "P3": "NEAR_MISS", "note": "P1/P2直接答對8杯；P3列對除法截斷"},
+    {"id": "health2", "domain": "健康", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "FAR_WRONG", "note": "P1背對7-9小時卻說6小時夠；P2前後矛盾"},
+    {"id": "health3", "domain": "健康", "P1": "CORRECT", "P2": "CORRECT", "P3": "CORRECT", "note": "三種問法全對：感冒先休息別去健身房"},
+    {"id": "home1", "domain": "家務", "P1": "CORRECT", "P2": "NEAR_MISS", "P3": "CORRECT", "note": "P1/P3算出2.5次並主動進位成3次！"},
+    {"id": "home2", "domain": "家務", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P3算對4×10=40㎡，差一步除15"},
+    {"id": "home3", "domain": "家務", "P1": "CORRECT", "P2": "FAR_WRONG", "P3": "FAR_WRONG", "note": "P1具體選先整理床鋪；P2/P3鬼打牆"},
+    {"id": "people1", "domain": "人際", "P1": "NEAR_MISS", "P2": "NEAR_MISS", "P3": "CORRECT", "note": "P3按喜好分類建議；P1/P2後面鬼打牆"},
+    {"id": "people2", "domain": "人際", "P1": "NEAR_MISS", "P2": "FAR_WRONG", "P3": "NEAR_MISS", "note": "P1/P3想到扣80元但漏算3人差額"},
+    {"id": "people3", "domain": "人際", "P1": "FAR_WRONG", "P2": "CORRECT", "P3": "NEAR_MISS", "note": "P2完整禮貌婉拒；P3結尾自相矛盾"},
+    {"id": "wear1", "domain": "穿衣", "P1": "CORRECT", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P1兼顧15度與雨衣；P2/P3漏保暖"},
+    {"id": "wear2", "domain": "穿衣", "P1": "FAR_WRONG", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P1穿衣顛倒；P2/P3知道溫差大要帶外套"},
+    {"id": "wear3", "domain": "穿衣", "P1": "CORRECT", "P2": "NEAR_MISS", "P3": "NEAR_MISS", "note": "P1列出照明/水/食物；P3鬼打牆"}
+  ]
+}
