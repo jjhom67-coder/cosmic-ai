@@ -1,0 +1,17 @@
+{
+ "reviewer": "Claude",
+ "heldout": {
+  "test-paint-0": {
+   "ok": true,
+   "note": "答 3 個桶，自動判分抓到最後一行「2 面圍牆」的 2"
+  },
+  "test-trip-1": {
+   "ok": true,
+   "note": "答 3 小時 20 分 = 200 分鐘；題目問分鐘，數值對但單位沒換"
+  },
+  "test-trip-2": {
+   "ok": true,
+   "note": "答 1 小時 20 分 = 80 分鐘；題目問分鐘，數值對但單位沒換"
+  }
+ }
+}
