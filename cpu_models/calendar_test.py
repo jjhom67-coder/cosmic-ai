@@ -108,13 +108,15 @@ def main():
     ap.add_argument("--url", default="http://127.0.0.1:8080")
     ap.add_argument("--out", required=True)
     ap.add_argument("--parts", default="1,2")
+    ap.add_argument("--n", type=int, default=300, help="max tokens per quiz answer")
     a = ap.parse_args()
     res = {"quiz": [], "long": []}
 
     if "1" in a.parts:
         for q, ans in QUIZ:
-            out, sec, _ = complete(a.url, chat(f"{TODAY}\n{CALENDAR}\n\n問題：{q}"))
+            out, sec, _ = complete(a.url, chat(f"{TODAY}\n{CALENDAR}\n\n問題：{q}"), n=a.n)
             res["quiz"].append({"q": q, "answer": ans, "reply": out, "sec": sec})
+            json.dump(res, open(a.out, "w"), ensure_ascii=False, indent=1)
             print(f"[{sec}s] {q}\n  正解：{ans}\n  回答：{out[-300:]}\n", flush=True)
 
     if "2" in a.parts:
