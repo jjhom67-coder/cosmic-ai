@@ -66,6 +66,28 @@
     "predicted_per_token_ms": 241.51185,
     "predicted_per_second": 4.140583577990065
    }
+  },
+  {
+   "diary_tokens": 16351,
+   "last_day": "2 月 24 日",
+   "reply": "1. 3 月 8 日\n2. 10 月 17 日\n3. 12 月 24 日下午 3 點",
+   "sec": 420.8,
+   "answers": [
+    "3 月 8 日",
+    "10 月 17 日",
+    "12 月 24 日下午 3 點"
+   ],
+   "timings": {
+    "cache_n": 7669,
+    "prompt_n": 8762,
+    "prompt_ms": 407284.638,
+    "prompt_per_token_ms": 46.483067564482994,
+    "prompt_per_second": 21.513210129963216,
+    "predicted_n": 42,
+    "predicted_ms": 13472.12,
+    "predicted_per_token_ms": 328.58829268292686,
+    "predicted_per_second": 3.0433220606704805
+   }
   }
  ]
 }
