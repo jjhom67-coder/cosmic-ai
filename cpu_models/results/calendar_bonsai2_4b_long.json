@@ -1,0 +1,27 @@
+{
+ "quiz": [],
+ "long": [
+  {
+   "diary_tokens": 1216,
+   "last_day": "1 月 30 日",
+   "reply": "3 月 8 日\n10 月 17 日\n12 月 24 日下午 3 點",
+   "sec": 53.1,
+   "answers": [
+    "3 月 8 日",
+    "10 月 17 日",
+    "12 月 24 日下午 3 點"
+   ],
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 1296,
+    "prompt_ms": 48215.028,
+    "prompt_per_token_ms": 37.202953703703706,
+    "prompt_per_second": 26.87958617383775,
+    "predicted_n": 32,
+    "predicted_ms": 4815.81,
+    "predicted_per_token_ms": 155.34870967741938,
+    "predicted_per_second": 6.437131032993411
+   }
+  }
+ ]
+}
